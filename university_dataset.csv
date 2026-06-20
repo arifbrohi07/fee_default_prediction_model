@@ -1,0 +1,1001 @@
+StudentID,FirstName,LastName,Email,Phone,DateOfBirth,Gender,Department,YearLevel,EnrollmentDate,CGPA,Status,City,Scholarship
+STU0001,Rahul,Akhtar,rahul.akhtar1@university.edu,+92-318-2719583,1998-04-13,Male,Information Technology,Senior,2021-03-17,2.11,Active,Karachi,Yes
+STU0002,Rabia,Baig,rabia.baig2@university.edu,+92-344-8038374,2003-09-01,Male,Civil Engineering,Senior,2019-10-25,2.9,Inactive,Quetta,Yes
+STU0003,Ravi,Siddiqui,ravi.siddiqui3@university.edu,+92-323-6647119,2005-10-30,Male,Economics,Freshman,2021-07-28,2.19,Active,Lahore,No
+STU0004,Noah,Singh,noah.singh4@university.edu,+92-339-9996414,2004-10-08,Male,Chemistry,Senior,2024-03-10,1.61,Active,Rawalpindi,No
+STU0005,Olivia,Taylor,olivia.taylor5@university.edu,+92-312-4823498,2002-01-21,Female,Civil Engineering,Freshman,2020-09-28,3.26,Active,Lahore,No
+STU0006,Maria,Reddy,maria.reddy6@university.edu,+92-332-4514944,2005-02-16,Female,Finance,Freshman,2021-09-17,1.91,Inactive,Islamabad,No
+STU0007,Tariq,Reddy,tariq.reddy7@university.edu,+92-324-6440561,2002-04-04,Male,Chemistry,Sophomore,2023-04-03,3.22,Active,Faisalabad,No
+STU0008,Maria,Malik,maria.malik8@university.edu,+92-330-4567281,2000-05-14,Female,Management,Senior,2022-11-05,3.69,Graduated,Hyderabad,No
+STU0009,Saad,Chaudhry,saad.chaudhry9@university.edu,+92-347-8187926,2000-10-07,Female,Information Technology,Junior,2022-10-24,2.85,Active,Islamabad,No
+STU0010,Zainab,Hassan,zainab.hassan10@university.edu,+92-337-2065818,1999-03-26,Female,Mathematics,Senior,2023-03-09,1.9,Inactive,Hyderabad,No
+STU0011,Iqra,Khan,iqra.khan11@university.edu,+92-344-5476583,2005-08-18,Female,Information Technology,Freshman,2020-04-22,3.2,Active,Multan,No
+STU0012,Madiha,Khan,madiha.khan12@university.edu,+92-342-3997281,2006-02-05,Male,Management,Junior,2023-09-13,2.16,Graduated,Rawalpindi,No
+STU0013,Nadia,Kumar,nadia.kumar13@university.edu,+92-343-1009594,2006-07-21,Female,Mathematics,Senior,2022-09-09,3.88,Active,Lahore,No
+STU0014,William,Abbasi,william.abbasi14@university.edu,+92-315-2437026,2000-09-07,Female,Computer Science,Freshman,2021-01-06,3.7,Inactive,Islamabad,No
+STU0015,Arjun,Smith,arjun.smith15@university.edu,+92-348-8099076,2004-03-01,Male,Mathematics,Sophomore,2021-02-24,2.82,Graduated,Quetta,No
+STU0016,Arjun,Kumar,arjun.kumar16@university.edu,+92-325-4769795,2002-11-30,Male,Management,Junior,2022-07-26,2.63,Active,Sialkot,No
+STU0017,Aroha,Baig,aroha.baig17@university.edu,+92-324-2130789,1998-01-30,Male,Electrical Engineering,Junior,2023-08-20,3.08,Active,Rawalpindi,No
+STU0018,Maria,Johnson,maria.johnson18@university.edu,+92-346-8930103,2000-05-27,Male,Biology,Senior,2020-05-28,3.31,Active,Peshawar,Yes
+STU0019,Omar,Verma,omar.verma19@university.edu,+92-313-2651177,2001-12-22,Male,Economics,Senior,2021-12-20,2.67,Graduated,Faisalabad,Yes
+STU0020,Amna,Raza,amna.raza20@university.edu,+92-321-5673212,2000-02-19,Female,Biology,Sophomore,2022-03-07,1.85,Active,Hyderabad,Yes
+STU0021,Fatima,Jones,fatima.jones21@university.edu,+92-320-7818496,1998-03-02,Female,Electrical Engineering,Senior,2023-11-22,3.62,Active,Multan,Yes
+STU0022,Tariq,Gupta,tariq.gupta22@university.edu,+92-339-5785687,1998-01-09,Female,Economics,Senior,2021-02-25,3.82,Active,Peshawar,No
+STU0023,Rabia,Hassan,rabia.hassan23@university.edu,+92-330-1959074,2004-06-30,Male,Information Technology,Senior,2022-09-15,1.65,Inactive,Rawalpindi,No
+STU0024,Fatima,Brown,fatima.brown24@university.edu,+92-314-4946066,1998-11-25,Female,Finance,Freshman,2020-09-15,1.67,Inactive,Peshawar,Yes
+STU0025,Tahira,Qureshi,tahira.qureshi25@university.edu,+92-330-5374922,2002-09-14,Male,Mechanical Engineering,Junior,2022-12-09,2.91,Active,Quetta,No
+STU0026,Bilal,Abbasi,bilal.abbasi26@university.edu,+92-310-8688755,2003-02-16,Male,Business Administration,Freshman,2023-11-18,3.84,Inactive,Peshawar,No
+STU0027,Bilal,Singh,bilal.singh27@university.edu,+92-320-8351517,1998-10-09,Female,Management,Freshman,2021-01-13,2.42,Graduated,Rawalpindi,No
+STU0028,Isabella,Sheikh,isabella.sheikh28@university.edu,+92-345-3607983,1999-07-05,Female,Chemistry,Junior,2020-04-24,3.72,Inactive,Peshawar,No
+STU0029,Rabia,Nawaz,rabia.nawaz29@university.edu,+92-313-2548511,2003-09-02,Female,Psychology,Junior,2021-01-27,3.76,Active,Karachi,No
+STU0030,Kavita,Chaudhry,kavita.chaudhry30@university.edu,+92-345-8175395,2005-02-22,Male,Chemistry,Freshman,2020-07-27,3.35,Active,Islamabad,Yes
+STU0031,Olivia,Kumar,olivia.kumar31@university.edu,+92-312-6171716,2004-07-13,Female,Biology,Freshman,2020-06-30,2.57,Active,Peshawar,No
+STU0032,Arjun,Sheikh,arjun.sheikh32@university.edu,+92-336-3592974,2001-12-19,Male,Statistics,Sophomore,2022-10-21,3.71,Active,Multan,Yes
+STU0033,Hira,Sharma,hira.sharma33@university.edu,+92-325-5476257,2006-10-10,Male,Management,Freshman,2021-12-22,3.51,Active,Karachi,No
+STU0034,Kamran,Raza,kamran.raza34@university.edu,+92-324-4740036,2003-03-01,Male,Business Administration,Sophomore,2021-05-18,3.55,Active,Faisalabad,No
+STU0035,Ava,Malik,ava.malik35@university.edu,+92-335-9996207,2006-09-03,Female,Chemistry,Freshman,2021-08-20,3.1,Active,Quetta,No
+STU0036,Aroha,Nawaz,aroha.nawaz36@university.edu,+92-330-8321474,1998-06-06,Male,Electrical Engineering,Senior,2023-01-04,2.59,Inactive,Peshawar,No
+STU0037,Hassan,Verma,hassan.verma37@university.edu,+92-322-7110622,1998-01-07,Female,Biology,Freshman,2024-03-09,2.85,Graduated,Faisalabad,No
+STU0038,Arjun,Akhtar,arjun.akhtar38@university.edu,+92-336-6472441,2006-01-27,Female,Management,Junior,2021-05-08,2.77,Inactive,Islamabad,No
+STU0039,Junaid,Gupta,junaid.gupta39@university.edu,+92-329-7812810,2005-08-06,Male,Information Technology,Junior,2020-08-22,3.04,Active,Peshawar,No
+STU0040,James,Wilson,james.wilson40@university.edu,+92-338-4585314,2004-10-20,Female,Mechanical Engineering,Sophomore,2021-06-21,2.66,Graduated,Lahore,No
+STU0041,Shahid,Taylor,shahid.taylor41@university.edu,+92-325-6207974,2001-10-04,Male,Electrical Engineering,Sophomore,2024-04-03,3.88,Active,Karachi,Yes
+STU0042,Amna,Smith,amna.smith42@university.edu,+92-336-4262081,2004-11-08,Female,Finance,Senior,2023-12-22,1.68,Active,Peshawar,No
+STU0043,Priya,Khan,priya.khan43@university.edu,+92-337-4671545,2006-06-03,Male,Finance,Senior,2023-12-26,3.71,Active,Rawalpindi,No
+STU0044,Mason,Akhtar,mason.akhtar44@university.edu,+92-343-6323376,2003-02-13,Female,Mathematics,Senior,2024-02-28,2.66,Inactive,Hyderabad,No
+STU0045,Ananya,Smith,ananya.smith45@university.edu,+92-327-9745959,2003-01-18,Female,Chemistry,Sophomore,2023-11-18,2.12,Active,Hyderabad,Yes
+STU0046,Pooja,Sarwar,pooja.sarwar46@university.edu,+92-344-2351868,2000-08-18,Male,Chemistry,Sophomore,2021-07-19,2.3,Active,Multan,No
+STU0047,Pooja,Ansari,pooja.ansari47@university.edu,+92-339-7975534,1998-09-21,Male,Economics,Sophomore,2021-12-13,2.33,Active,Multan,Yes
+STU0048,Noah,Davis,noah.davis48@university.edu,+92-329-7542890,2002-04-08,Female,Psychology,Sophomore,2019-09-13,3.86,Active,Peshawar,No
+STU0049,Farah,Johnson,farah.johnson49@university.edu,+92-335-3768991,1998-04-29,Female,Economics,Sophomore,2021-07-20,3.17,Inactive,Rawalpindi,Yes
+STU0050,Mason,Mehta,mason.mehta50@university.edu,+92-337-3276659,2004-08-21,Female,Civil Engineering,Sophomore,2023-05-20,1.57,Active,Quetta,No
+STU0051,Ahmed,Ansari,ahmed.ansari51@university.edu,+92-334-5668371,2003-02-06,Female,Business Administration,Junior,2021-07-23,3.4,Active,Hyderabad,Yes
+STU0052,Ananya,Jones,ananya.jones52@university.edu,+92-312-1520596,1998-08-02,Male,Business Administration,Sophomore,2020-12-03,3.13,Active,Sialkot,No
+STU0053,Amna,Chaudhry,amna.chaudhry53@university.edu,+92-323-8801975,2003-04-24,Female,Mechanical Engineering,Junior,2020-04-22,2.91,Active,Sialkot,Yes
+STU0054,Kavita,Siddiqui,kavita.siddiqui54@university.edu,+92-329-7296605,2001-06-28,Female,Electrical Engineering,Sophomore,2022-11-29,1.56,Active,Sialkot,No
+STU0055,Omar,Abbasi,omar.abbasi55@university.edu,+92-346-1689025,2005-09-03,Female,Civil Engineering,Senior,2024-03-07,1.8,Graduated,Faisalabad,Yes
+STU0056,Shahid,Sharma,shahid.sharma56@university.edu,+92-316-8273315,1998-02-21,Female,Finance,Senior,2022-01-08,3.56,Graduated,Islamabad,No
+STU0057,Hira,Williams,hira.williams57@university.edu,+92-344-9111742,2005-04-18,Female,Chemistry,Senior,2023-02-13,3.52,Graduated,Sialkot,No
+STU0058,Ahmed,Javed,ahmed.javed58@university.edu,+92-339-7358385,1998-12-21,Female,Chemistry,Freshman,2024-08-10,2.63,Active,Faisalabad,No
+STU0059,Uzma,Ansari,uzma.ansari59@university.edu,+92-348-5635017,2001-12-24,Male,Statistics,Sophomore,2021-02-11,2.35,Active,Peshawar,No
+STU0060,Uzma,Miller,uzma.miller60@university.edu,+92-341-8519121,2006-07-03,Male,Physics,Freshman,2023-07-16,2.69,Active,Peshawar,No
+STU0061,Vikram,Javed,vikram.javed61@university.edu,+92-345-9907391,2001-06-08,Female,Mechanical Engineering,Senior,2022-12-05,2.42,Graduated,Rawalpindi,No
+STU0062,Asim,Reddy,asim.reddy62@university.edu,+92-322-6294016,2001-01-14,Male,Chemistry,Sophomore,2021-01-27,2.08,Active,Peshawar,No
+STU0063,Maria,Wilson,maria.wilson63@university.edu,+92-316-4256752,2006-07-11,Female,Biology,Sophomore,2023-01-05,2.21,Active,Islamabad,No
+STU0064,Ali,Jones,ali.jones64@university.edu,+92-345-5901239,1999-06-03,Male,Chemistry,Senior,2019-12-03,3.94,Active,Karachi,No
+STU0065,Adeel,Smith,adeel.smith65@university.edu,+92-326-9014965,2002-12-10,Male,Business Administration,Freshman,2020-09-12,3.91,Active,Hyderabad,Yes
+STU0066,Jawad,Hassan,jawad.hassan66@university.edu,+92-329-2429098,1999-09-14,Male,Mathematics,Freshman,2024-03-19,2.91,Inactive,Multan,No
+STU0067,Kavita,Williams,kavita.williams67@university.edu,+92-347-8194570,2002-04-08,Female,Psychology,Freshman,2022-02-23,2.24,Inactive,Lahore,No
+STU0068,Rahul,Ansari,rahul.ansari68@university.edu,+92-321-2259379,2000-12-19,Male,Mechanical Engineering,Freshman,2020-02-14,1.89,Active,Hyderabad,No
+STU0069,Faisal,Ali,faisal.ali69@university.edu,+92-339-2194198,2000-08-06,Male,Chemistry,Junior,2023-08-18,2.21,Graduated,Sialkot,No
+STU0070,Farah,Akhtar,farah.akhtar70@university.edu,+92-327-3386328,2004-02-09,Male,Physics,Freshman,2023-04-19,1.87,Active,Quetta,No
+STU0071,Waqas,Akhtar,waqas.akhtar71@university.edu,+92-327-9396529,2003-04-04,Female,Information Technology,Senior,2021-05-15,3.25,Active,Sialkot,Yes
+STU0072,William,Verma,william.verma72@university.edu,+92-315-4840714,2006-03-28,Male,Business Administration,Junior,2023-01-19,2.13,Inactive,Karachi,No
+STU0073,Adeel,Williams,adeel.williams73@university.edu,+92-347-8312936,2005-04-22,Female,Psychology,Freshman,2021-03-23,1.95,Active,Faisalabad,No
+STU0074,Noor,Patel,noor.patel74@university.edu,+92-336-9312590,2005-07-07,Female,Electrical Engineering,Senior,2024-06-22,1.9,Inactive,Karachi,No
+STU0075,Zainab,Patel,zainab.patel75@university.edu,+92-335-9633492,2000-10-30,Male,Business Administration,Senior,2020-04-25,3.93,Active,Karachi,No
+STU0076,Rukhsana,Kumar,rukhsana.kumar76@university.edu,+92-313-4415140,2004-12-25,Female,Statistics,Sophomore,2022-06-17,3.06,Active,Hyderabad,No
+STU0077,Sana,Ahmed,sana.ahmed77@university.edu,+92-320-6213522,2005-01-24,Male,Civil Engineering,Senior,2024-02-23,2.1,Active,Peshawar,Yes
+STU0078,Madiha,Akhtar,madiha.akhtar78@university.edu,+92-328-9537455,2005-04-07,Female,Finance,Senior,2020-07-12,2.75,Active,Hyderabad,No
+STU0079,Madiha,Miller,madiha.miller79@university.edu,+92-342-3290229,1999-08-16,Male,Economics,Junior,2020-09-25,3.8,Active,Faisalabad,No
+STU0080,Liam,Khan,liam.khan80@university.edu,+92-347-9214801,2001-03-04,Male,Information Technology,Senior,2021-05-04,3.59,Inactive,Hyderabad,No
+STU0081,Noor,Miller,noor.miller81@university.edu,+92-330-4165061,2006-07-22,Male,Biology,Senior,2021-10-12,2.64,Active,Multan,Yes
+STU0082,Ahmed,Smith,ahmed.smith82@university.edu,+92-319-9310235,2005-11-28,Male,Management,Sophomore,2024-03-19,2.45,Inactive,Sialkot,No
+STU0083,Ava,Sheikh,ava.sheikh83@university.edu,+92-310-3418526,2002-12-09,Female,Electrical Engineering,Sophomore,2022-08-13,3.78,Active,Hyderabad,No
+STU0084,Noor,Taylor,noor.taylor84@university.edu,+92-331-9952696,2005-10-08,Female,Economics,Junior,2023-04-23,1.7,Graduated,Hyderabad,Yes
+STU0085,Tahira,Malik,tahira.malik85@university.edu,+92-324-2516313,2000-08-19,Female,Mechanical Engineering,Freshman,2023-07-03,3.8,Graduated,Lahore,No
+STU0086,Tariq,Abbasi,tariq.abbasi86@university.edu,+92-328-7014016,1998-04-29,Female,Computer Science,Senior,2021-06-26,3.49,Active,Peshawar,No
+STU0087,Jawad,Butt,jawad.butt87@university.edu,+92-334-5040453,1999-11-28,Female,Mathematics,Sophomore,2020-02-09,3.02,Active,Hyderabad,No
+STU0088,Madiha,Nawaz,madiha.nawaz88@university.edu,+92-328-3650391,2005-06-24,Male,Computer Science,Senior,2024-03-05,2.66,Active,Sialkot,No
+STU0089,Rahul,Verma,rahul.verma89@university.edu,+92-322-7454081,2005-09-28,Female,Chemistry,Freshman,2022-03-24,3.61,Active,Multan,No
+STU0090,Jawad,Sarwar,jawad.sarwar90@university.edu,+92-335-5605016,2005-11-04,Male,Chemistry,Freshman,2019-10-15,3.94,Inactive,Hyderabad,No
+STU0091,Kavita,Baig,kavita.baig91@university.edu,+92-322-5204819,2004-10-22,Male,Statistics,Freshman,2021-08-22,2.05,Graduated,Karachi,No
+STU0092,James,Agarwal,james.agarwal92@university.edu,+92-315-5951131,1998-05-17,Female,Civil Engineering,Senior,2021-09-17,3.33,Active,Peshawar,No
+STU0093,James,Jones,james.jones93@university.edu,+92-320-5311242,2002-02-07,Female,Biology,Junior,2022-06-24,3.78,Graduated,Faisalabad,Yes
+STU0094,Madiha,Malik,madiha.malik94@university.edu,+92-335-7136687,1999-07-31,Male,Statistics,Senior,2020-12-06,3.65,Active,Quetta,Yes
+STU0095,Madiha,Kumar,madiha.kumar95@university.edu,+92-334-7232293,2005-07-18,Male,Information Technology,Sophomore,2023-06-08,2.16,Active,Karachi,No
+STU0096,Mason,Taylor,mason.taylor96@university.edu,+92-339-6069909,2000-06-25,Female,Mechanical Engineering,Freshman,2020-01-08,3.09,Active,Karachi,Yes
+STU0097,Samina,Johnson,samina.johnson97@university.edu,+92-318-7520395,1999-04-21,Female,Electrical Engineering,Junior,2020-12-24,3.72,Graduated,Rawalpindi,No
+STU0098,Aroha,Mirza,aroha.mirza98@university.edu,+92-349-7847048,2002-08-27,Female,Mechanical Engineering,Freshman,2020-03-21,3.58,Graduated,Faisalabad,No
+STU0099,Waqas,Agarwal,waqas.agarwal99@university.edu,+92-333-7017548,2000-08-25,Male,Finance,Senior,2021-09-12,1.75,Active,Peshawar,Yes
+STU0100,Noah,Reddy,noah.reddy100@university.edu,+92-348-1358318,1999-01-11,Male,Mechanical Engineering,Junior,2020-11-08,3.1,Active,Islamabad,No
+STU0101,Usman,Miller,usman.miller101@university.edu,+92-324-6512314,2000-04-28,Male,Civil Engineering,Freshman,2020-11-16,3.53,Active,Islamabad,No
+STU0102,Naveed,Nawaz,naveed.nawaz102@university.edu,+92-311-3211291,2006-12-15,Male,Mathematics,Junior,2020-04-13,3.15,Active,Sialkot,No
+STU0103,Ayesha,Butt,ayesha.butt103@university.edu,+92-343-2906718,2000-12-22,Male,Computer Science,Senior,2020-05-17,3.35,Active,Faisalabad,Yes
+STU0104,Waqas,Brown,waqas.brown104@university.edu,+92-343-6060517,2000-06-26,Female,Civil Engineering,Freshman,2019-11-28,3.32,Active,Hyderabad,No
+STU0105,Farah,Sheikh,farah.sheikh105@university.edu,+92-315-6404139,2003-07-02,Male,Information Technology,Freshman,2022-02-25,1.68,Active,Quetta,No
+STU0106,Rizwan,Moore,rizwan.moore106@university.edu,+92-337-2663938,2003-12-14,Male,Chemistry,Sophomore,2022-03-18,2.76,Active,Hyderabad,No
+STU0107,Junaid,Sharma,junaid.sharma107@university.edu,+92-330-8159911,2003-02-01,Female,Economics,Junior,2021-12-30,3.32,Active,Islamabad,No
+STU0108,Usman,Qureshi,usman.qureshi108@university.edu,+92-333-3182975,1998-12-16,Male,Electrical Engineering,Junior,2022-02-01,1.74,Graduated,Lahore,No
+STU0109,Asim,Verma,asim.verma109@university.edu,+92-332-2738129,2006-02-01,Male,Computer Science,Sophomore,2021-04-12,3,Graduated,Hyderabad,No
+STU0110,Noah,Sheikh,noah.sheikh110@university.edu,+92-327-4794319,2001-12-05,Female,Finance,Freshman,2022-10-14,2.42,Inactive,Quetta,Yes
+STU0111,Hira,Hussain,hira.hussain111@university.edu,+92-332-1102438,2005-11-18,Male,Statistics,Sophomore,2021-05-25,3.8,Inactive,Multan,Yes
+STU0112,Nadia,Ahmed,nadia.ahmed112@university.edu,+92-336-8610913,1999-01-11,Female,Information Technology,Sophomore,2022-08-22,2.04,Active,Quetta,No
+STU0113,Kavita,Davis,kavita.davis113@university.edu,+92-320-1834876,2004-09-08,Male,Electrical Engineering,Junior,2024-08-14,1.63,Active,Multan,No
+STU0114,Zubair,Agarwal,zubair.agarwal114@university.edu,+92-317-6791039,2002-08-24,Female,Chemistry,Freshman,2020-11-15,3.39,Active,Sialkot,No
+STU0115,Rukhsana,Abbasi,rukhsana.abbasi115@university.edu,+92-313-1128967,1998-07-06,Male,Physics,Junior,2021-11-18,3.96,Active,Islamabad,No
+STU0116,Faisal,Patel,faisal.patel116@university.edu,+92-321-3167376,1999-05-07,Female,Computer Science,Sophomore,2022-06-15,3.37,Inactive,Rawalpindi,No
+STU0117,Usman,Mehta,usman.mehta117@university.edu,+92-314-6252285,2006-04-28,Female,Computer Science,Senior,2022-02-10,1.55,Graduated,Multan,No
+STU0118,Sana,Mehta,sana.mehta118@university.edu,+92-349-8719145,1998-03-27,Female,Business Administration,Freshman,2020-08-17,3.5,Active,Lahore,No
+STU0119,Farah,Wilson,farah.wilson119@university.edu,+92-329-6696087,2002-06-29,Male,Biology,Junior,2020-02-09,2.49,Active,Lahore,Yes
+STU0120,Rukhsana,Brown,rukhsana.brown120@university.edu,+92-319-4963933,2000-03-05,Male,Management,Sophomore,2024-01-07,2.37,Active,Peshawar,No
+STU0121,Zubair,Mirza,zubair.mirza121@university.edu,+92-341-8783840,2006-07-11,Female,Statistics,Junior,2023-05-05,1.69,Graduated,Faisalabad,No
+STU0122,Waqas,Malik,waqas.malik122@university.edu,+92-327-1942411,2003-04-05,Female,Psychology,Freshman,2023-03-17,2.26,Active,Hyderabad,No
+STU0123,Hassan,Hassan,hassan.hassan123@university.edu,+92-315-9507186,2002-02-19,Female,Finance,Senior,2021-04-10,1.69,Inactive,Rawalpindi,Yes
+STU0124,Waqas,Davis,waqas.davis124@university.edu,+92-342-3531028,2005-04-23,Male,Physics,Senior,2021-06-20,3.01,Active,Faisalabad,Yes
+STU0125,Shahid,Butt,shahid.butt125@university.edu,+92-338-9792411,1998-06-10,Male,Physics,Junior,2023-08-20,2.59,Active,Quetta,No
+STU0126,Junaid,Sharma,junaid.sharma126@university.edu,+92-331-2105817,2005-08-12,Female,Civil Engineering,Freshman,2019-12-17,3.47,Inactive,Multan,No
+STU0127,Saad,Moore,saad.moore127@university.edu,+92-319-6869018,1999-09-08,Female,Business Administration,Senior,2020-02-14,2.96,Active,Sialkot,Yes
+STU0128,Samina,Miller,samina.miller128@university.edu,+92-318-9831414,2002-03-23,Male,Mechanical Engineering,Senior,2024-02-08,2.32,Inactive,Faisalabad,Yes
+STU0129,Bushra,Abbasi,bushra.abbasi129@university.edu,+92-341-4221313,2000-01-09,Male,Physics,Sophomore,2021-07-31,3.87,Active,Lahore,No
+STU0130,Noah,Sheikh,noah.sheikh130@university.edu,+92-343-1633297,2003-09-11,Female,Statistics,Sophomore,2022-09-10,3.59,Inactive,Multan,No
+STU0131,Tariq,Butt,tariq.butt131@university.edu,+92-320-8342941,2005-10-08,Male,Statistics,Senior,2023-03-03,3.52,Active,Peshawar,No
+STU0132,Tahira,Sarwar,tahira.sarwar132@university.edu,+92-344-5012581,2006-06-09,Female,Information Technology,Senior,2024-01-23,2.62,Active,Faisalabad,No
+STU0133,Madiha,Sarwar,madiha.sarwar133@university.edu,+92-320-4350371,2006-09-23,Male,Economics,Junior,2022-06-26,2.82,Active,Hyderabad,No
+STU0134,Iqra,Sheikh,iqra.sheikh134@university.edu,+92-328-2407191,2005-12-23,Male,Finance,Junior,2022-07-23,3.63,Active,Rawalpindi,No
+STU0135,Olivia,Verma,olivia.verma135@university.edu,+92-332-1447451,1999-01-11,Female,Management,Freshman,2020-11-28,3.54,Active,Rawalpindi,No
+STU0136,Amna,Gupta,amna.gupta136@university.edu,+92-316-6625238,1998-12-01,Male,Business Administration,Sophomore,2020-12-03,1.57,Active,Quetta,No
+STU0137,Vikram,Chaudhry,vikram.chaudhry137@university.edu,+92-310-2329187,2006-07-06,Male,Information Technology,Junior,2022-04-18,2.62,Active,Islamabad,No
+STU0138,Sana,Sarwar,sana.sarwar138@university.edu,+92-336-8669093,2000-08-31,Male,Chemistry,Freshman,2020-05-07,1.62,Active,Sialkot,Yes
+STU0139,Rahul,Brown,rahul.brown139@university.edu,+92-337-1026245,2004-06-13,Female,Physics,Sophomore,2023-09-11,1.86,Inactive,Multan,No
+STU0140,Arjun,Qureshi,arjun.qureshi140@university.edu,+92-344-9511546,2003-11-15,Male,Business Administration,Senior,2020-01-17,3.88,Active,Karachi,No
+STU0141,Bushra,Nawaz,bushra.nawaz141@university.edu,+92-332-5045421,2006-05-20,Male,Computer Science,Junior,2021-09-01,3.47,Active,Karachi,No
+STU0142,Naveed,Sharma,naveed.sharma142@university.edu,+92-339-9028420,2005-03-17,Male,Mathematics,Sophomore,2024-04-27,3.45,Active,Hyderabad,Yes
+STU0143,Faisal,Raza,faisal.raza143@university.edu,+92-330-6202210,1998-06-29,Female,Statistics,Senior,2020-10-13,3.71,Active,Karachi,No
+STU0144,Faisal,Singh,faisal.singh144@university.edu,+92-327-3088344,2006-10-04,Female,Computer Science,Senior,2024-07-09,3.14,Active,Hyderabad,No
+STU0145,Noor,Butt,noor.butt145@university.edu,+92-343-5474830,2003-07-26,Male,Information Technology,Senior,2022-06-15,2.42,Active,Multan,No
+STU0146,Naveed,Sarwar,naveed.sarwar146@university.edu,+92-328-6142147,2001-08-08,Female,Electrical Engineering,Senior,2020-02-11,2.32,Active,Hyderabad,No
+STU0147,Waqas,Ali,waqas.ali147@university.edu,+92-337-5606274,2006-02-25,Male,Finance,Freshman,2021-08-23,3.04,Graduated,Multan,No
+STU0148,Shahid,Siddiqui,shahid.siddiqui148@university.edu,+92-338-1583829,1998-05-08,Male,Mathematics,Freshman,2024-06-04,3.02,Active,Faisalabad,No
+STU0149,Rizwan,Davis,rizwan.davis149@university.edu,+92-333-7241348,1998-05-13,Female,Civil Engineering,Freshman,2020-07-11,3.2,Inactive,Islamabad,No
+STU0150,Sadia,Patel,sadia.patel150@university.edu,+92-311-4121368,2005-04-14,Female,Chemistry,Senior,2021-01-24,3.9,Inactive,Lahore,No
+STU0151,Kavita,Nawaz,kavita.nawaz151@university.edu,+92-328-9240971,2005-11-23,Male,Psychology,Freshman,2020-11-13,3.99,Active,Lahore,No
+STU0152,Hira,Agarwal,hira.agarwal152@university.edu,+92-330-6828829,1998-12-26,Male,Statistics,Junior,2023-06-28,3.92,Active,Islamabad,No
+STU0153,James,Kumar,james.kumar153@university.edu,+92-318-4971774,2003-09-15,Female,Physics,Freshman,2020-05-06,3.96,Active,Rawalpindi,No
+STU0154,Madiha,Miller,madiha.miller154@university.edu,+92-329-7680015,1999-06-16,Female,Civil Engineering,Senior,2024-08-15,1.72,Active,Sialkot,Yes
+STU0155,Bilal,Patel,bilal.patel155@university.edu,+92-343-6779998,2005-03-16,Male,Electrical Engineering,Sophomore,2022-03-10,2.66,Active,Multan,Yes
+STU0156,Olivia,Akhtar,olivia.akhtar156@university.edu,+92-330-4782763,2003-10-24,Female,Mathematics,Junior,2021-05-15,1.91,Active,Quetta,No
+STU0157,Rahul,Miller,rahul.miller157@university.edu,+92-344-2567468,2001-01-29,Male,Mathematics,Sophomore,2023-03-04,2.26,Active,Sialkot,No
+STU0158,Olivia,Davis,olivia.davis158@university.edu,+92-312-5440189,1998-06-18,Male,Finance,Senior,2024-07-05,1.57,Inactive,Karachi,No
+STU0159,William,Jones,william.jones159@university.edu,+92-335-5990112,2001-04-01,Female,Mechanical Engineering,Freshman,2021-05-11,2.71,Graduated,Karachi,No
+STU0160,Waqas,Joshi,waqas.joshi160@university.edu,+92-319-6244264,2003-06-07,Female,Psychology,Junior,2020-10-22,2.35,Active,Islamabad,No
+STU0161,Shahid,Miller,shahid.miller161@university.edu,+92-327-8542969,1999-03-11,Male,Business Administration,Sophomore,2021-01-08,2.67,Active,Karachi,No
+STU0162,Rizwan,Taylor,rizwan.taylor162@university.edu,+92-330-6246485,2002-09-09,Male,Physics,Sophomore,2024-07-08,3.76,Active,Rawalpindi,No
+STU0163,Uzma,Abbasi,uzma.abbasi163@university.edu,+92-342-8671057,2003-07-31,Male,Computer Science,Sophomore,2020-03-03,3.86,Inactive,Faisalabad,Yes
+STU0164,Fatima,Sarwar,fatima.sarwar164@university.edu,+92-340-5794062,2003-07-21,Male,Civil Engineering,Freshman,2024-08-12,3.61,Active,Islamabad,No
+STU0165,Rohan,Kumar,rohan.kumar165@university.edu,+92-313-4265774,2006-07-26,Female,Economics,Junior,2021-09-19,1.61,Active,Multan,No
+STU0166,Ravi,Miller,ravi.miller166@university.edu,+92-317-3158613,2001-02-19,Male,Finance,Senior,2023-02-28,3.2,Active,Faisalabad,No
+STU0167,Ravi,Mirza,ravi.mirza167@university.edu,+92-312-1760064,2000-03-26,Male,Civil Engineering,Sophomore,2022-07-09,2.5,Graduated,Faisalabad,No
+STU0168,Rukhsana,Reddy,rukhsana.reddy168@university.edu,+92-349-6344047,1999-09-03,Male,Civil Engineering,Senior,2022-07-22,1.85,Inactive,Quetta,No
+STU0169,Shahid,Brown,shahid.brown169@university.edu,+92-340-1279121,2003-12-21,Female,Psychology,Junior,2023-08-22,2.91,Graduated,Lahore,No
+STU0170,Aroha,Abbasi,aroha.abbasi170@university.edu,+92-311-8962302,2006-12-08,Female,Management,Sophomore,2023-09-25,3.68,Graduated,Karachi,No
+STU0171,Tariq,Williams,tariq.williams171@university.edu,+92-334-3479264,2005-01-20,Male,Information Technology,Freshman,2023-02-21,3.44,Inactive,Lahore,No
+STU0172,Ayesha,Agarwal,ayesha.agarwal172@university.edu,+92-323-7884990,2001-07-08,Female,Economics,Freshman,2020-07-07,2.53,Graduated,Islamabad,No
+STU0173,Iqra,Patel,iqra.patel173@university.edu,+92-321-8711874,2005-06-05,Female,Psychology,Junior,2022-08-12,2.44,Graduated,Quetta,No
+STU0174,Imran,Javed,imran.javed174@university.edu,+92-329-5848684,2001-02-16,Male,Biology,Senior,2021-05-04,2.06,Active,Hyderabad,No
+STU0175,Iqra,Hussain,iqra.hussain175@university.edu,+92-334-7619156,2001-03-24,Female,Electrical Engineering,Sophomore,2022-11-18,3.19,Active,Karachi,No
+STU0176,Pooja,Qureshi,pooja.qureshi176@university.edu,+92-340-4590102,2001-11-19,Male,Management,Junior,2022-02-22,3.14,Inactive,Quetta,No
+STU0177,Omar,Taylor,omar.taylor177@university.edu,+92-343-4786141,2006-04-23,Male,Civil Engineering,Freshman,2021-01-03,2.11,Active,Multan,No
+STU0178,Pooja,Smith,pooja.smith178@university.edu,+92-345-3649811,1999-02-16,Female,Mechanical Engineering,Senior,2023-12-27,1.84,Active,Peshawar,No
+STU0179,Ahmed,Sarwar,ahmed.sarwar179@university.edu,+92-346-4896008,2005-03-30,Male,Computer Science,Sophomore,2023-12-23,1.72,Active,Islamabad,Yes
+STU0180,Olivia,Mehta,olivia.mehta180@university.edu,+92-328-1628578,2006-11-02,Male,Psychology,Junior,2020-09-16,3.84,Inactive,Sialkot,Yes
+STU0181,Isabella,Sharma,isabella.sharma181@university.edu,+92-341-3251501,2001-03-11,Female,Psychology,Junior,2023-04-06,2.86,Active,Lahore,No
+STU0182,Tariq,Reddy,tariq.reddy182@university.edu,+92-331-5949685,2005-04-09,Male,Chemistry,Sophomore,2023-09-11,1.97,Inactive,Multan,No
+STU0183,Shahid,Patel,shahid.patel183@university.edu,+92-318-9010350,1998-12-22,Female,Economics,Sophomore,2023-06-02,1.74,Active,Quetta,No
+STU0184,Amna,Agarwal,amna.agarwal184@university.edu,+92-346-1191859,2006-06-15,Female,Chemistry,Junior,2021-07-07,2.25,Graduated,Peshawar,Yes
+STU0185,Arjun,Akhtar,arjun.akhtar185@university.edu,+92-342-6217344,2003-03-22,Male,Chemistry,Junior,2020-07-24,2.51,Active,Sialkot,No
+STU0186,Kamran,Chaudhry,kamran.chaudhry186@university.edu,+92-348-7268384,2003-05-13,Female,Mathematics,Senior,2022-03-20,3.37,Inactive,Peshawar,No
+STU0187,Sneha,Moore,sneha.moore187@university.edu,+92-333-2310346,2006-10-31,Male,Electrical Engineering,Freshman,2022-08-12,2.62,Inactive,Rawalpindi,No
+STU0188,Jawad,Jones,jawad.jones188@university.edu,+92-338-2950183,1999-09-06,Male,Mathematics,Senior,2021-07-03,3.64,Active,Rawalpindi,No
+STU0189,Emma,Hassan,emma.hassan189@university.edu,+92-346-1968662,2003-02-01,Female,Mathematics,Junior,2022-07-18,2.54,Graduated,Karachi,No
+STU0190,Saad,Khan,saad.khan190@university.edu,+92-337-6780235,2006-05-13,Male,Physics,Freshman,2022-11-28,1.68,Active,Hyderabad,Yes
+STU0191,Faisal,Joshi,faisal.joshi191@university.edu,+92-336-7282411,2000-01-08,Female,Statistics,Senior,2020-06-04,3.41,Active,Multan,Yes
+STU0192,Sneha,Jones,sneha.jones192@university.edu,+92-321-7594429,1999-06-29,Male,Mechanical Engineering,Sophomore,2024-06-27,2.37,Active,Karachi,No
+STU0193,Madiha,Jones,madiha.jones193@university.edu,+92-325-8728009,2002-10-04,Female,Biology,Sophomore,2021-10-16,3.56,Active,Peshawar,Yes
+STU0194,Hassan,Joshi,hassan.joshi194@university.edu,+92-325-4457475,2004-11-23,Male,Statistics,Freshman,2024-08-14,3.72,Inactive,Karachi,No
+STU0195,Zubair,Hassan,zubair.hassan195@university.edu,+92-324-4645172,2000-09-29,Male,Information Technology,Sophomore,2019-11-30,2.51,Inactive,Quetta,No
+STU0196,Liam,Davis,liam.davis196@university.edu,+92-330-4974590,2001-07-30,Female,Civil Engineering,Sophomore,2023-01-07,3.43,Graduated,Rawalpindi,No
+STU0197,Junaid,Abbasi,junaid.abbasi197@university.edu,+92-321-8167236,2001-02-01,Female,Computer Science,Freshman,2022-10-15,3.87,Active,Multan,No
+STU0198,Vikram,Joshi,vikram.joshi198@university.edu,+92-344-8944327,2002-07-31,Male,Mathematics,Sophomore,2021-05-07,2.44,Active,Islamabad,No
+STU0199,Mason,Hassan,mason.hassan199@university.edu,+92-318-7516590,2004-04-22,Male,Economics,Junior,2022-01-01,2.89,Active,Faisalabad,Yes
+STU0200,Isabella,Agarwal,isabella.agarwal200@university.edu,+92-322-1864641,2002-02-28,Female,Electrical Engineering,Senior,2022-09-01,3.31,Graduated,Sialkot,Yes
+STU0201,Ava,Malik,ava.malik201@university.edu,+92-345-4640933,2000-02-10,Female,Statistics,Sophomore,2023-12-08,2.97,Active,Quetta,Yes
+STU0202,Rabia,Raza,rabia.raza202@university.edu,+92-340-5070038,2006-04-26,Male,Electrical Engineering,Senior,2023-11-08,4,Active,Rawalpindi,No
+STU0203,Kavita,Sarwar,kavita.sarwar203@university.edu,+92-329-5388275,2002-04-09,Female,Psychology,Senior,2022-08-28,3.12,Active,Lahore,No
+STU0204,Ravi,Patel,ravi.patel204@university.edu,+92-346-4712363,2000-04-12,Male,Business Administration,Freshman,2021-06-02,2.53,Active,Rawalpindi,No
+STU0205,Faisal,Mirza,faisal.mirza205@university.edu,+92-325-9376888,2000-03-14,Female,Business Administration,Junior,2020-12-15,2.45,Active,Hyderabad,No
+STU0206,Tariq,Singh,tariq.singh206@university.edu,+92-321-1985360,1999-11-25,Male,Mathematics,Freshman,2023-09-15,2.87,Graduated,Karachi,Yes
+STU0207,Junaid,Chaudhry,junaid.chaudhry207@university.edu,+92-310-4669507,2005-01-27,Female,Physics,Junior,2020-01-18,3.27,Active,Sialkot,No
+STU0208,Arjun,Johnson,arjun.johnson208@university.edu,+92-310-1280618,1998-03-06,Female,Computer Science,Junior,2022-08-25,2.88,Active,Rawalpindi,No
+STU0209,Emma,Butt,emma.butt209@university.edu,+92-325-4220085,1999-03-15,Female,Management,Junior,2020-03-16,2.81,Active,Multan,Yes
+STU0210,Bushra,Mehta,bushra.mehta210@university.edu,+92-324-6032739,2003-02-24,Male,Civil Engineering,Freshman,2021-01-11,3.98,Active,Multan,No
+STU0211,Rizwan,Miller,rizwan.miller211@university.edu,+92-320-2387242,2003-05-04,Female,Computer Science,Senior,2023-03-28,1.52,Graduated,Faisalabad,Yes
+STU0212,Sophia,Williams,sophia.williams212@university.edu,+92-346-8977571,1998-06-24,Female,Physics,Freshman,2020-11-06,3.75,Active,Quetta,Yes
+STU0213,Hira,Patel,hira.patel213@university.edu,+92-335-2290796,1998-03-06,Female,Physics,Sophomore,2022-12-16,1.86,Inactive,Peshawar,No
+STU0214,Sneha,Jones,sneha.jones214@university.edu,+92-315-9401909,2001-09-20,Female,Economics,Freshman,2023-11-26,3.35,Active,Multan,No
+STU0215,Olivia,Malik,olivia.malik215@university.edu,+92-348-7655572,2001-10-27,Female,Civil Engineering,Freshman,2023-12-23,3.03,Graduated,Quetta,No
+STU0216,Uzma,Baig,uzma.baig216@university.edu,+92-347-7376562,2001-12-28,Male,Biology,Junior,2021-10-08,2.58,Active,Lahore,Yes
+STU0217,Maria,Mirza,maria.mirza217@university.edu,+92-334-6312979,2002-04-06,Female,Information Technology,Freshman,2024-01-23,3.08,Active,Karachi,No
+STU0218,Waqas,Kumar,waqas.kumar218@university.edu,+92-321-8230636,2006-07-16,Female,Chemistry,Senior,2020-03-28,1.83,Active,Karachi,Yes
+STU0219,Asim,Miller,asim.miller219@university.edu,+92-334-1207041,1999-01-17,Female,Civil Engineering,Senior,2023-01-07,3.46,Active,Lahore,No
+STU0220,Jawad,Williams,jawad.williams220@university.edu,+92-327-6052144,1999-11-26,Female,Mechanical Engineering,Senior,2021-10-19,1.92,Active,Lahore,No
+STU0221,Farah,Hussain,farah.hussain221@university.edu,+92-333-5222820,2002-09-21,Male,Chemistry,Senior,2022-05-19,3.46,Inactive,Sialkot,No
+STU0222,Madiha,Sheikh,madiha.sheikh222@university.edu,+92-331-7373495,1999-07-09,Female,Chemistry,Senior,2019-09-14,3.87,Active,Multan,No
+STU0223,Samina,Patel,samina.patel223@university.edu,+92-321-7681351,2004-10-06,Female,Information Technology,Junior,2020-10-16,2.7,Graduated,Hyderabad,No
+STU0224,Ahmed,Gupta,ahmed.gupta224@university.edu,+92-317-4352088,2001-02-22,Male,Finance,Freshman,2024-01-27,2.48,Graduated,Hyderabad,No
+STU0225,Waqas,Sarwar,waqas.sarwar225@university.edu,+92-336-9376917,2005-10-08,Male,Electrical Engineering,Junior,2024-04-04,3.62,Active,Quetta,No
+STU0226,Pooja,Verma,pooja.verma226@university.edu,+92-348-9040224,2006-11-07,Female,Economics,Senior,2020-01-30,2.62,Inactive,Karachi,No
+STU0227,Vikram,Jones,vikram.jones227@university.edu,+92-325-6956059,2004-08-29,Male,Mechanical Engineering,Freshman,2020-02-22,1.77,Inactive,Multan,No
+STU0228,James,Verma,james.verma228@university.edu,+92-342-9703982,1999-03-10,Male,Computer Science,Senior,2020-03-20,2.15,Active,Multan,No
+STU0229,Kavita,Wilson,kavita.wilson229@university.edu,+92-311-9099554,2005-09-29,Male,Biology,Junior,2020-07-05,2.36,Active,Lahore,Yes
+STU0230,Olivia,Mirza,olivia.mirza230@university.edu,+92-323-9742856,2001-11-27,Female,Chemistry,Junior,2021-08-03,2.64,Active,Lahore,No
+STU0231,Rohan,Agarwal,rohan.agarwal231@university.edu,+92-317-1378915,2001-07-30,Female,Electrical Engineering,Freshman,2021-05-07,1.61,Graduated,Islamabad,No
+STU0232,Rukhsana,Butt,rukhsana.butt232@university.edu,+92-339-4889890,2004-03-10,Female,Mathematics,Sophomore,2021-07-09,2.9,Active,Multan,No
+STU0233,Ayesha,Taylor,ayesha.taylor233@university.edu,+92-310-4603680,2000-03-19,Male,Psychology,Junior,2022-12-26,2.57,Graduated,Lahore,Yes
+STU0234,Emma,Jones,emma.jones234@university.edu,+92-317-5401559,2000-02-05,Female,Business Administration,Junior,2021-06-29,1.99,Inactive,Multan,No
+STU0235,Aroha,Akhtar,aroha.akhtar235@university.edu,+92-321-5990296,2001-11-26,Male,Business Administration,Sophomore,2024-05-28,2.64,Active,Lahore,No
+STU0236,Samina,Akhtar,samina.akhtar236@university.edu,+92-334-8016887,2000-01-20,Male,Business Administration,Senior,2023-07-22,1.85,Active,Islamabad,No
+STU0237,Rahul,Jones,rahul.jones237@university.edu,+92-321-3799538,2005-10-11,Female,Management,Junior,2023-04-14,3.83,Active,Islamabad,No
+STU0238,Olivia,Agarwal,olivia.agarwal238@university.edu,+92-310-9130388,2004-12-12,Male,Computer Science,Sophomore,2024-07-08,2.4,Active,Rawalpindi,No
+STU0239,Junaid,Johnson,junaid.johnson239@university.edu,+92-320-2386982,2002-08-30,Male,Information Technology,Sophomore,2024-05-17,2.61,Active,Karachi,No
+STU0240,Kamran,Jones,kamran.jones240@university.edu,+92-341-9569902,2001-03-28,Male,Mathematics,Freshman,2024-01-16,2.64,Active,Rawalpindi,No
+STU0241,Naveed,Ali,naveed.ali241@university.edu,+92-337-2718262,2006-07-10,Male,Information Technology,Junior,2022-02-20,2.87,Active,Hyderabad,No
+STU0242,Asim,Qureshi,asim.qureshi242@university.edu,+92-325-4521171,2002-12-04,Female,Finance,Senior,2020-04-28,3.44,Active,Sialkot,No
+STU0243,James,Ansari,james.ansari243@university.edu,+92-344-5715824,2000-04-27,Male,Statistics,Junior,2019-12-31,2.93,Graduated,Quetta,No
+STU0244,Jawad,Hussain,jawad.hussain244@university.edu,+92-318-7905438,2003-10-09,Male,Management,Junior,2023-06-23,3.54,Graduated,Islamabad,No
+STU0245,Amna,Mirza,amna.mirza245@university.edu,+92-335-9211754,2005-12-23,Male,Business Administration,Junior,2024-04-23,2.12,Graduated,Multan,No
+STU0246,Waqas,Malik,waqas.malik246@university.edu,+92-335-9650558,2005-02-08,Female,Statistics,Junior,2024-08-07,3.42,Active,Hyderabad,No
+STU0247,Aroha,Khan,aroha.khan247@university.edu,+92-339-7009980,2006-09-06,Male,Finance,Senior,2023-10-10,1.73,Active,Multan,No
+STU0248,Uzma,Hussain,uzma.hussain248@university.edu,+92-346-3191007,2001-08-15,Female,Finance,Junior,2021-04-03,2.34,Graduated,Karachi,Yes
+STU0249,Omar,Reddy,omar.reddy249@university.edu,+92-339-1011340,1998-03-08,Female,Electrical Engineering,Sophomore,2024-06-22,1.89,Graduated,Islamabad,No
+STU0250,Tariq,Hussain,tariq.hussain250@university.edu,+92-333-3777050,1999-01-18,Male,Mechanical Engineering,Senior,2021-09-08,2.13,Graduated,Quetta,No
+STU0251,Farah,Qureshi,farah.qureshi251@university.edu,+92-314-3226333,2005-11-22,Male,Electrical Engineering,Senior,2019-09-03,2.03,Active,Karachi,No
+STU0252,Liam,Akhtar,liam.akhtar252@university.edu,+92-324-7426846,2002-09-26,Male,Information Technology,Freshman,2020-05-28,2.69,Active,Faisalabad,No
+STU0253,William,Abbasi,william.abbasi253@university.edu,+92-318-3396676,1999-07-16,Male,Economics,Freshman,2024-01-02,3.53,Inactive,Islamabad,No
+STU0254,Asim,Ansari,asim.ansari254@university.edu,+92-349-8421969,2005-01-16,Male,Information Technology,Freshman,2020-07-07,3.8,Active,Islamabad,Yes
+STU0255,Aroha,Gupta,aroha.gupta255@university.edu,+92-325-5646746,2001-12-10,Male,Economics,Sophomore,2021-06-06,3.48,Inactive,Sialkot,No
+STU0256,Kavita,Ahmed,kavita.ahmed256@university.edu,+92-348-9548370,2005-05-20,Male,Management,Senior,2021-05-10,2.01,Active,Karachi,No
+STU0257,Uzma,Gupta,uzma.gupta257@university.edu,+92-314-9863176,1999-04-07,Male,Physics,Junior,2022-06-20,3.1,Active,Islamabad,No
+STU0258,Ava,Davis,ava.davis258@university.edu,+92-340-2224599,2002-09-20,Male,Business Administration,Freshman,2022-09-23,3.21,Active,Quetta,No
+STU0259,Hassan,Hassan,hassan.hassan259@university.edu,+92-342-7969792,2006-11-07,Female,Economics,Senior,2022-07-04,2.22,Active,Rawalpindi,No
+STU0260,Maria,Qureshi,maria.qureshi260@university.edu,+92-319-9999133,2001-06-23,Female,Electrical Engineering,Senior,2022-07-14,3.8,Inactive,Lahore,No
+STU0261,Vikram,Verma,vikram.verma261@university.edu,+92-315-8289425,2006-03-09,Male,Finance,Senior,2021-01-01,1.64,Inactive,Sialkot,Yes
+STU0262,Samina,Butt,samina.butt262@university.edu,+92-310-3748655,1999-05-05,Female,Computer Science,Junior,2023-08-20,1.84,Inactive,Rawalpindi,No
+STU0263,Tariq,Kumar,tariq.kumar263@university.edu,+92-317-1492516,1999-06-04,Female,Information Technology,Senior,2024-01-17,3.68,Active,Rawalpindi,Yes
+STU0264,Saad,Davis,saad.davis264@university.edu,+92-333-1930113,2005-01-14,Female,Electrical Engineering,Sophomore,2022-06-13,2.64,Active,Islamabad,No
+STU0265,Kavita,Sheikh,kavita.sheikh265@university.edu,+92-342-1043092,2004-06-08,Male,Mechanical Engineering,Freshman,2023-09-20,1.79,Active,Karachi,No
+STU0266,Bushra,Gupta,bushra.gupta266@university.edu,+92-336-4766741,1999-09-07,Female,Mathematics,Sophomore,2024-06-22,1.59,Active,Faisalabad,No
+STU0267,Liam,Malik,liam.malik267@university.edu,+92-313-4008898,2004-05-30,Male,Business Administration,Freshman,2020-05-02,2.76,Active,Lahore,No
+STU0268,Ava,Sarwar,ava.sarwar268@university.edu,+92-345-8662929,2006-09-04,Male,Finance,Junior,2021-05-29,2.32,Active,Quetta,No
+STU0269,Ananya,Taylor,ananya.taylor269@university.edu,+92-341-4278644,2000-09-20,Male,Psychology,Sophomore,2021-09-24,2.98,Active,Multan,Yes
+STU0270,Kamran,Jones,kamran.jones270@university.edu,+92-310-6620658,2001-11-19,Male,Mechanical Engineering,Senior,2024-05-16,3.23,Graduated,Quetta,Yes
+STU0271,Rabia,Williams,rabia.williams271@university.edu,+92-319-5694689,2000-09-02,Male,Economics,Freshman,2022-06-04,3.9,Active,Rawalpindi,No
+STU0272,Vikram,Kumar,vikram.kumar272@university.edu,+92-342-3239990,2003-02-21,Female,Information Technology,Freshman,2020-02-21,2.95,Inactive,Sialkot,Yes
+STU0273,Farah,Chaudhry,farah.chaudhry273@university.edu,+92-335-6473593,2000-08-27,Female,Chemistry,Senior,2021-02-16,3.63,Active,Peshawar,Yes
+STU0274,Imran,Chaudhry,imran.chaudhry274@university.edu,+92-316-3757754,2006-09-30,Female,Statistics,Senior,2022-12-11,1.77,Active,Multan,Yes
+STU0275,Naveed,Singh,naveed.singh275@university.edu,+92-326-3011815,2006-08-22,Male,Physics,Sophomore,2022-03-14,2.27,Graduated,Quetta,Yes
+STU0276,Rabia,Patel,rabia.patel276@university.edu,+92-332-7647878,1999-08-31,Male,Electrical Engineering,Junior,2023-08-27,2.12,Active,Islamabad,Yes
+STU0277,Sadia,Agarwal,sadia.agarwal277@university.edu,+92-339-2709721,2004-03-27,Male,Information Technology,Freshman,2022-10-01,2.12,Active,Karachi,No
+STU0278,Bilal,Raza,bilal.raza278@university.edu,+92-315-5342289,2002-06-29,Male,Business Administration,Freshman,2023-07-07,3.08,Active,Peshawar,No
+STU0279,Emma,Chaudhry,emma.chaudhry279@university.edu,+92-331-3055673,1999-01-12,Male,Management,Senior,2024-06-01,3.57,Active,Islamabad,No
+STU0280,Liam,Mehta,liam.mehta280@university.edu,+92-321-6938182,2003-07-26,Male,Computer Science,Sophomore,2021-10-23,3.21,Active,Quetta,No
+STU0281,William,Mirza,william.mirza281@university.edu,+92-328-9370012,1998-05-22,Female,Civil Engineering,Senior,2023-02-20,3.04,Active,Lahore,No
+STU0282,Rizwan,Chaudhry,rizwan.chaudhry282@university.edu,+92-343-5180005,2002-09-14,Male,Physics,Senior,2023-04-09,3.71,Graduated,Faisalabad,No
+STU0283,Naveed,Johnson,naveed.johnson283@university.edu,+92-334-5537157,2001-11-10,Male,Management,Freshman,2022-11-02,2.76,Active,Sialkot,No
+STU0284,Ayesha,Hussain,ayesha.hussain284@university.edu,+92-347-4905100,1998-08-28,Male,Statistics,Freshman,2022-04-24,2.82,Active,Peshawar,No
+STU0285,Naveed,Hassan,naveed.hassan285@university.edu,+92-334-6952633,2006-07-27,Male,Physics,Sophomore,2022-11-23,3.62,Active,Sialkot,No
+STU0286,Emma,Singh,emma.singh286@university.edu,+92-346-3384080,2004-08-20,Male,Computer Science,Senior,2023-08-11,3.25,Inactive,Quetta,No
+STU0287,Uzma,Ali,uzma.ali287@university.edu,+92-311-9832340,1999-01-05,Female,Computer Science,Freshman,2020-12-20,3,Active,Sialkot,No
+STU0288,Emma,Chaudhry,emma.chaudhry288@university.edu,+92-330-1999183,2001-10-27,Male,Information Technology,Sophomore,2020-08-29,3.8,Inactive,Islamabad,Yes
+STU0289,Noah,Williams,noah.williams289@university.edu,+92-335-2695038,2002-02-03,Female,Electrical Engineering,Junior,2021-10-05,3.26,Active,Islamabad,No
+STU0290,Rohan,Verma,rohan.verma290@university.edu,+92-321-6986539,2006-11-18,Male,Mechanical Engineering,Sophomore,2022-05-25,3.12,Active,Quetta,No
+STU0291,Bilal,Butt,bilal.butt291@university.edu,+92-335-1543292,2006-03-05,Male,Computer Science,Junior,2023-08-08,3.87,Inactive,Peshawar,Yes
+STU0292,Isabella,Johnson,isabella.johnson292@university.edu,+92-332-6360633,1999-07-31,Male,Business Administration,Freshman,2023-11-05,1.69,Graduated,Faisalabad,No
+STU0293,Ali,Nawaz,ali.nawaz293@university.edu,+92-326-2812519,2000-05-08,Male,Physics,Freshman,2023-07-21,1.67,Active,Hyderabad,No
+STU0294,Tariq,Joshi,tariq.joshi294@university.edu,+92-334-2701688,2003-07-13,Female,Management,Sophomore,2021-10-15,2.38,Active,Hyderabad,Yes
+STU0295,Emma,Ali,emma.ali295@university.edu,+92-316-2244876,2001-04-22,Female,Computer Science,Sophomore,2021-06-14,2.15,Active,Islamabad,Yes
+STU0296,Iqra,Qureshi,iqra.qureshi296@university.edu,+92-311-8236404,2001-10-16,Male,Civil Engineering,Senior,2023-02-08,3.73,Active,Karachi,Yes
+STU0297,Noor,Ansari,noor.ansari297@university.edu,+92-344-5450404,2000-02-18,Female,Economics,Junior,2023-07-29,2.89,Active,Lahore,Yes
+STU0298,Sadia,Davis,sadia.davis298@university.edu,+92-333-1064014,2004-03-01,Female,Finance,Freshman,2022-06-02,1.88,Active,Sialkot,No
+STU0299,Imran,Sheikh,imran.sheikh299@university.edu,+92-315-8945197,1998-04-16,Male,Physics,Junior,2020-08-15,3.1,Active,Hyderabad,No
+STU0300,Sophia,Nawaz,sophia.nawaz300@university.edu,+92-333-7399588,1999-01-09,Female,Mechanical Engineering,Sophomore,2022-09-19,2.47,Active,Karachi,No
+STU0301,Waqas,Reddy,waqas.reddy301@university.edu,+92-313-3535551,2000-12-14,Male,Physics,Freshman,2024-05-11,2.17,Graduated,Faisalabad,No
+STU0302,Ravi,Wilson,ravi.wilson302@university.edu,+92-343-8023480,2000-07-20,Female,Biology,Sophomore,2020-01-03,3.6,Active,Quetta,Yes
+STU0303,Sadia,Ali,sadia.ali303@university.edu,+92-349-3473761,2003-08-19,Male,Civil Engineering,Senior,2022-07-25,3.5,Active,Islamabad,No
+STU0304,Emma,Raza,emma.raza304@university.edu,+92-337-4387643,1999-06-01,Male,Computer Science,Junior,2022-01-15,1.7,Active,Lahore,Yes
+STU0305,Rizwan,Miller,rizwan.miller305@university.edu,+92-343-8686601,2002-06-16,Male,Biology,Senior,2021-06-29,3.64,Active,Multan,No
+STU0306,Nadia,Davis,nadia.davis306@university.edu,+92-316-2772258,2004-08-05,Male,Civil Engineering,Junior,2023-12-02,3.91,Inactive,Faisalabad,No
+STU0307,Saad,Gupta,saad.gupta307@university.edu,+92-312-3889032,2005-05-06,Female,Psychology,Senior,2022-11-15,3.02,Active,Sialkot,No
+STU0308,Hassan,Mehta,hassan.mehta308@university.edu,+92-340-5506097,2001-09-19,Female,Information Technology,Freshman,2020-12-30,1.62,Active,Quetta,No
+STU0309,Maria,Johnson,maria.johnson309@university.edu,+92-324-3254614,2005-10-22,Female,Mechanical Engineering,Senior,2020-03-20,3.93,Active,Quetta,No
+STU0310,Zubair,Qureshi,zubair.qureshi310@university.edu,+92-336-9127895,2000-02-09,Female,Psychology,Freshman,2020-11-06,3.78,Inactive,Islamabad,Yes
+STU0311,Samina,Brown,samina.brown311@university.edu,+92-346-1485669,2002-07-11,Male,Mathematics,Sophomore,2024-01-16,3.63,Active,Karachi,No
+STU0312,Hassan,Reddy,hassan.reddy312@university.edu,+92-327-7179919,1998-07-27,Female,Management,Senior,2021-09-08,3.26,Graduated,Lahore,Yes
+STU0313,Amna,Kumar,amna.kumar313@university.edu,+92-340-6867997,2003-06-26,Female,Civil Engineering,Sophomore,2022-03-02,1.94,Active,Lahore,No
+STU0314,Ayesha,Gupta,ayesha.gupta314@university.edu,+92-323-4713654,1998-07-23,Male,Mathematics,Sophomore,2024-06-14,2.93,Active,Multan,Yes
+STU0315,Ava,Khan,ava.khan315@university.edu,+92-348-1141997,2003-04-26,Male,Management,Junior,2020-05-28,3.12,Inactive,Quetta,No
+STU0316,Farah,Gupta,farah.gupta316@university.edu,+92-329-9734854,2001-11-29,Female,Psychology,Freshman,2021-01-29,2.05,Active,Rawalpindi,No
+STU0317,Iqra,Moore,iqra.moore317@university.edu,+92-340-2071008,2004-10-30,Female,Chemistry,Junior,2021-05-04,3.21,Graduated,Faisalabad,No
+STU0318,Saad,Abbasi,saad.abbasi318@university.edu,+92-313-7779646,2000-02-11,Female,Mathematics,Sophomore,2022-07-26,3.41,Graduated,Karachi,No
+STU0319,Faisal,Nawaz,faisal.nawaz319@university.edu,+92-347-4186247,2002-09-11,Female,Economics,Sophomore,2021-11-04,3.34,Graduated,Rawalpindi,No
+STU0320,Mason,Singh,mason.singh320@university.edu,+92-345-4038955,2003-09-09,Female,Chemistry,Freshman,2024-05-28,1.92,Active,Islamabad,No
+STU0321,Rohan,Miller,rohan.miller321@university.edu,+92-331-2498202,2006-07-22,Male,Management,Junior,2020-09-09,3.87,Active,Quetta,No
+STU0322,James,Sharma,james.sharma322@university.edu,+92-317-8894293,2002-03-03,Male,Chemistry,Freshman,2022-12-13,2.24,Active,Peshawar,Yes
+STU0323,Ava,Gupta,ava.gupta323@university.edu,+92-319-3304606,2003-12-11,Male,Chemistry,Junior,2021-12-25,1.64,Active,Sialkot,No
+STU0324,Nadia,Patel,nadia.patel324@university.edu,+92-331-3966618,2006-01-10,Female,Mathematics,Freshman,2024-01-13,1.7,Active,Hyderabad,No
+STU0325,Rabia,Siddiqui,rabia.siddiqui325@university.edu,+92-315-3171071,2004-06-18,Female,Statistics,Senior,2020-07-21,2.72,Active,Multan,No
+STU0326,Rizwan,Khan,rizwan.khan326@university.edu,+92-310-6405839,1998-06-04,Male,Biology,Freshman,2020-10-13,3.33,Graduated,Karachi,No
+STU0327,Kamran,Singh,kamran.singh327@university.edu,+92-347-6135759,2001-07-02,Male,Mathematics,Freshman,2020-03-29,2.46,Active,Quetta,No
+STU0328,Madiha,Williams,madiha.williams328@university.edu,+92-318-6750102,2004-09-08,Female,Biology,Junior,2021-07-23,2.58,Active,Islamabad,No
+STU0329,Ayesha,Baig,ayesha.baig329@university.edu,+92-311-9466346,2000-07-07,Male,Information Technology,Freshman,2020-05-26,2.03,Active,Karachi,No
+STU0330,William,Nawaz,william.nawaz330@university.edu,+92-313-2813842,2006-08-26,Male,Biology,Freshman,2023-02-28,1.62,Graduated,Lahore,No
+STU0331,Waqas,Gupta,waqas.gupta331@university.edu,+92-319-4447632,1999-05-22,Male,Biology,Junior,2021-01-30,2.69,Active,Lahore,No
+STU0332,Tahira,Moore,tahira.moore332@university.edu,+92-316-9582968,2005-11-10,Male,Mathematics,Junior,2022-01-05,3.58,Active,Lahore,No
+STU0333,Imran,Moore,imran.moore333@university.edu,+92-322-7004931,2000-03-29,Female,Statistics,Junior,2021-02-20,3.58,Active,Karachi,No
+STU0334,Mason,Ansari,mason.ansari334@university.edu,+92-310-1213899,2005-09-19,Male,Management,Freshman,2022-05-12,2.33,Inactive,Hyderabad,No
+STU0335,Zainab,Brown,zainab.brown335@university.edu,+92-326-4878226,1998-11-04,Female,Information Technology,Junior,2023-09-21,1.75,Active,Hyderabad,Yes
+STU0336,Omar,Butt,omar.butt336@university.edu,+92-330-8147013,1998-06-11,Male,Finance,Freshman,2021-04-18,2.4,Active,Karachi,No
+STU0337,Arjun,Siddiqui,arjun.siddiqui337@university.edu,+92-327-2559464,2001-09-08,Female,Business Administration,Junior,2022-02-13,3.89,Active,Lahore,No
+STU0338,Sadia,Reddy,sadia.reddy338@university.edu,+92-340-8075620,2001-01-18,Male,Finance,Freshman,2021-10-29,3.22,Active,Karachi,No
+STU0339,Omar,Joshi,omar.joshi339@university.edu,+92-338-4041047,2004-08-16,Female,Psychology,Junior,2024-03-01,2.92,Inactive,Karachi,No
+STU0340,Adeel,Johnson,adeel.johnson340@university.edu,+92-314-5389135,1999-04-08,Female,Management,Freshman,2021-12-21,2.6,Graduated,Rawalpindi,No
+STU0341,Arjun,Sharma,arjun.sharma341@university.edu,+92-316-8261982,2003-10-28,Male,Biology,Senior,2023-07-11,3.25,Active,Multan,No
+STU0342,Olivia,Miller,olivia.miller342@university.edu,+92-320-9482016,2004-11-15,Female,Computer Science,Senior,2019-09-24,3.11,Active,Lahore,No
+STU0343,Ahmed,Javed,ahmed.javed343@university.edu,+92-345-7352484,2001-09-17,Female,Chemistry,Sophomore,2019-12-13,2.77,Active,Hyderabad,No
+STU0344,Emma,Davis,emma.davis344@university.edu,+92-330-2991570,2003-01-10,Female,Electrical Engineering,Freshman,2024-06-20,2.75,Active,Multan,No
+STU0345,Hassan,Miller,hassan.miller345@university.edu,+92-348-6110305,2004-02-28,Male,Computer Science,Senior,2024-04-18,1.73,Active,Faisalabad,Yes
+STU0346,Liam,Baig,liam.baig346@university.edu,+92-348-8937865,2003-02-05,Female,Business Administration,Senior,2022-10-22,3.42,Active,Lahore,No
+STU0347,Ali,Sharma,ali.sharma347@university.edu,+92-328-9757456,2001-12-25,Female,Finance,Freshman,2023-03-21,3.91,Active,Islamabad,No
+STU0348,Bilal,Joshi,bilal.joshi348@university.edu,+92-317-7591709,1999-03-15,Male,Chemistry,Senior,2023-02-03,1.99,Active,Faisalabad,Yes
+STU0349,Ravi,Joshi,ravi.joshi349@university.edu,+92-347-3067274,1998-07-10,Female,Management,Senior,2023-03-20,3.59,Graduated,Sialkot,No
+STU0350,Uzma,Khan,uzma.khan350@university.edu,+92-337-9102253,2003-12-13,Male,Information Technology,Sophomore,2019-12-09,2.88,Graduated,Islamabad,Yes
+STU0351,Rizwan,Moore,rizwan.moore351@university.edu,+92-334-8024028,2004-10-18,Male,Management,Junior,2021-06-21,2.76,Active,Faisalabad,No
+STU0352,Waqas,Chaudhry,waqas.chaudhry352@university.edu,+92-342-6014930,1999-07-20,Female,Economics,Sophomore,2023-01-16,3.25,Active,Peshawar,No
+STU0353,Sneha,Singh,sneha.singh353@university.edu,+92-321-9453929,2005-07-17,Female,Mathematics,Freshman,2023-08-25,3.13,Active,Rawalpindi,No
+STU0354,Aroha,Davis,aroha.davis354@university.edu,+92-344-5797075,2005-06-25,Female,Information Technology,Freshman,2022-01-02,3.19,Inactive,Lahore,Yes
+STU0355,Rizwan,Mirza,rizwan.mirza355@university.edu,+92-320-5808610,1998-08-06,Female,Mechanical Engineering,Sophomore,2019-12-25,2,Active,Quetta,No
+STU0356,Ravi,Jones,ravi.jones356@university.edu,+92-349-4763253,1998-05-13,Female,Business Administration,Sophomore,2024-03-25,2.63,Inactive,Quetta,Yes
+STU0357,Isabella,Gupta,isabella.gupta357@university.edu,+92-330-1902651,2002-05-07,Male,Economics,Junior,2024-02-01,3.94,Active,Sialkot,No
+STU0358,Olivia,Baig,olivia.baig358@university.edu,+92-347-4296204,2005-02-08,Male,Information Technology,Junior,2023-08-24,3.12,Active,Islamabad,Yes
+STU0359,Hira,Butt,hira.butt359@university.edu,+92-337-5682726,2006-03-30,Female,Biology,Sophomore,2020-05-02,2.44,Active,Sialkot,No
+STU0360,Ali,Sharma,ali.sharma360@university.edu,+92-330-1853212,2003-03-26,Female,Information Technology,Senior,2020-07-14,1.6,Inactive,Rawalpindi,No
+STU0361,Usman,Patel,usman.patel361@university.edu,+92-342-3673793,2003-11-23,Female,Physics,Senior,2020-09-11,2.8,Active,Faisalabad,No
+STU0362,William,Ansari,william.ansari362@university.edu,+92-323-9900294,2005-06-10,Female,Business Administration,Freshman,2021-07-10,2.4,Active,Faisalabad,No
+STU0363,Amna,Taylor,amna.taylor363@university.edu,+92-330-7398370,2004-12-19,Male,Physics,Senior,2019-11-21,3.21,Active,Rawalpindi,No
+STU0364,Ayesha,Williams,ayesha.williams364@university.edu,+92-338-9167227,2006-08-22,Male,Business Administration,Junior,2022-07-20,3.51,Graduated,Peshawar,No
+STU0365,Shahid,Qureshi,shahid.qureshi365@university.edu,+92-310-2098434,1999-01-29,Male,Mathematics,Sophomore,2024-01-01,2.84,Graduated,Multan,Yes
+STU0366,Rabia,Jones,rabia.jones366@university.edu,+92-314-3579573,2005-11-18,Male,Management,Senior,2023-10-28,3.44,Graduated,Faisalabad,Yes
+STU0367,Zainab,Malik,zainab.malik367@university.edu,+92-314-4819259,1998-08-11,Female,Mathematics,Senior,2024-02-13,2.13,Active,Hyderabad,No
+STU0368,Farah,Patel,farah.patel368@university.edu,+92-310-2060950,1998-03-11,Male,Economics,Freshman,2023-06-10,1.8,Active,Rawalpindi,Yes
+STU0369,Faisal,Abbasi,faisal.abbasi369@university.edu,+92-338-7399057,2004-10-20,Female,Electrical Engineering,Freshman,2021-03-30,3.41,Active,Islamabad,No
+STU0370,Bilal,Mehta,bilal.mehta370@university.edu,+92-319-6000558,2006-12-08,Female,Statistics,Freshman,2024-06-05,2.86,Inactive,Rawalpindi,No
+STU0371,Sana,Ali,sana.ali371@university.edu,+92-345-2428191,1998-01-21,Female,Civil Engineering,Sophomore,2023-01-04,2.49,Graduated,Faisalabad,No
+STU0372,Junaid,Brown,junaid.brown372@university.edu,+92-326-4260252,1999-08-07,Male,Mathematics,Sophomore,2020-09-11,2.05,Graduated,Sialkot,Yes
+STU0373,Noah,Miller,noah.miller373@university.edu,+92-314-5205840,2003-03-05,Male,Mechanical Engineering,Sophomore,2022-09-30,1.68,Graduated,Sialkot,No
+STU0374,Noor,Singh,noor.singh374@university.edu,+92-328-2171198,1999-06-10,Male,Mechanical Engineering,Junior,2023-05-05,2.09,Active,Hyderabad,No
+STU0375,Tahira,Abbasi,tahira.abbasi375@university.edu,+92-333-6307189,2005-10-11,Female,Civil Engineering,Sophomore,2020-07-09,2.91,Active,Faisalabad,No
+STU0376,James,Baig,james.baig376@university.edu,+92-333-3253277,2005-12-27,Female,Information Technology,Senior,2023-04-05,2.59,Active,Hyderabad,No
+STU0377,Kavita,Abbasi,kavita.abbasi377@university.edu,+92-348-2375290,2003-06-18,Female,Biology,Sophomore,2020-04-10,1.94,Inactive,Peshawar,No
+STU0378,Rohan,Malik,rohan.malik378@university.edu,+92-342-1523352,2006-02-27,Female,Electrical Engineering,Sophomore,2024-09-01,1.55,Active,Rawalpindi,No
+STU0379,Naveed,Jones,naveed.jones379@university.edu,+92-335-4746463,2003-04-18,Female,Mechanical Engineering,Sophomore,2024-01-05,1.87,Active,Rawalpindi,Yes
+STU0380,Sadia,Kumar,sadia.kumar380@university.edu,+92-349-3782393,2003-08-19,Male,Computer Science,Senior,2023-05-20,2.1,Active,Islamabad,No
+STU0381,Ananya,Smith,ananya.smith381@university.edu,+92-324-2054635,2002-01-09,Female,Computer Science,Junior,2020-11-22,3.4,Active,Karachi,No
+STU0382,Rukhsana,Kumar,rukhsana.kumar382@university.edu,+92-312-6437011,2002-05-09,Male,Psychology,Junior,2022-03-20,3.7,Graduated,Quetta,No
+STU0383,Rizwan,Gupta,rizwan.gupta383@university.edu,+92-314-9668165,2002-02-05,Female,Civil Engineering,Senior,2023-05-01,3.75,Active,Rawalpindi,No
+STU0384,Asim,Singh,asim.singh384@university.edu,+92-310-9419427,2003-06-18,Male,Statistics,Senior,2022-05-15,3.72,Active,Peshawar,Yes
+STU0385,Shahid,Hussain,shahid.hussain385@university.edu,+92-348-2985251,2000-05-16,Male,Mathematics,Senior,2020-09-17,1.89,Active,Lahore,No
+STU0386,Sneha,Smith,sneha.smith386@university.edu,+92-336-1376582,2003-05-17,Male,Physics,Freshman,2022-12-23,1.9,Active,Sialkot,No
+STU0387,Bilal,Brown,bilal.brown387@university.edu,+92-320-5332877,1998-06-10,Male,Management,Senior,2022-11-16,1.87,Inactive,Sialkot,Yes
+STU0388,William,Sarwar,william.sarwar388@university.edu,+92-340-9081054,1998-12-18,Male,Physics,Sophomore,2022-03-08,3.02,Active,Sialkot,No
+STU0389,James,Wilson,james.wilson389@university.edu,+92-326-3813903,2006-08-10,Female,Mathematics,Senior,2023-02-28,3.15,Inactive,Sialkot,Yes
+STU0390,Kamran,Gupta,kamran.gupta390@university.edu,+92-343-9461748,2002-04-28,Female,Mathematics,Sophomore,2020-04-10,1.54,Inactive,Lahore,No
+STU0391,Adeel,Taylor,adeel.taylor391@university.edu,+92-342-2971598,2004-09-22,Male,Computer Science,Senior,2024-08-02,3.46,Graduated,Islamabad,Yes
+STU0392,Sophia,Verma,sophia.verma392@university.edu,+92-343-8196691,2003-11-09,Male,Economics,Senior,2021-09-28,3.69,Active,Faisalabad,Yes
+STU0393,Farah,Chaudhry,farah.chaudhry393@university.edu,+92-315-5752426,2000-11-08,Female,Psychology,Junior,2023-12-17,2.08,Active,Karachi,Yes
+STU0394,Jawad,Williams,jawad.williams394@university.edu,+92-323-6299951,1999-04-28,Female,Biology,Junior,2019-09-15,2.44,Active,Islamabad,No
+STU0395,Priya,Wilson,priya.wilson395@university.edu,+92-346-7134489,2000-11-04,Female,Chemistry,Senior,2024-06-16,2.84,Active,Multan,No
+STU0396,Hira,Kumar,hira.kumar396@university.edu,+92-329-6777340,2004-04-09,Female,Biology,Sophomore,2022-05-18,2.13,Graduated,Lahore,No
+STU0397,Waqas,Siddiqui,waqas.siddiqui397@university.edu,+92-331-1873301,1999-02-15,Male,Physics,Senior,2022-07-08,2.5,Graduated,Karachi,Yes
+STU0398,Liam,Mirza,liam.mirza398@university.edu,+92-314-5413951,2003-04-16,Male,Management,Junior,2023-01-12,2.59,Active,Sialkot,Yes
+STU0399,Rohan,Gupta,rohan.gupta399@university.edu,+92-348-1964069,2002-06-30,Male,Civil Engineering,Senior,2023-05-06,2.8,Active,Karachi,No
+STU0400,Noah,Williams,noah.williams400@university.edu,+92-342-9653916,2001-03-17,Male,Physics,Sophomore,2019-11-08,3.46,Graduated,Karachi,No
+STU0401,Amna,Khan,amna.khan401@university.edu,+92-332-7629401,1999-10-07,Female,Electrical Engineering,Sophomore,2021-03-19,3.45,Inactive,Karachi,Yes
+STU0402,Mason,Qureshi,mason.qureshi402@university.edu,+92-347-6840069,2004-03-01,Female,Chemistry,Junior,2023-09-27,3.57,Active,Sialkot,No
+STU0403,Madiha,Mehta,madiha.mehta403@university.edu,+92-342-2786185,2004-06-12,Male,Computer Science,Junior,2021-02-16,1.94,Active,Lahore,No
+STU0404,William,Jones,william.jones404@university.edu,+92-334-9113963,2006-11-24,Male,Civil Engineering,Junior,2021-01-25,3.24,Active,Hyderabad,Yes
+STU0405,Adeel,Akhtar,adeel.akhtar405@university.edu,+92-324-4857587,2000-11-22,Female,Electrical Engineering,Senior,2021-10-23,3.08,Active,Rawalpindi,Yes
+STU0406,Vikram,Nawaz,vikram.nawaz406@university.edu,+92-331-2275551,2000-10-13,Male,Chemistry,Senior,2020-03-09,2.5,Active,Faisalabad,No
+STU0407,Sophia,Davis,sophia.davis407@university.edu,+92-322-9371819,2001-01-07,Male,Mathematics,Sophomore,2023-11-07,3.21,Graduated,Peshawar,No
+STU0408,Rabia,Baig,rabia.baig408@university.edu,+92-332-3617171,2000-04-10,Male,Finance,Freshman,2021-01-24,3.59,Active,Hyderabad,Yes
+STU0409,Ravi,Jones,ravi.jones409@university.edu,+92-330-9260100,1998-06-23,Female,Finance,Senior,2022-05-15,2.43,Active,Rawalpindi,No
+STU0410,Sadia,Baig,sadia.baig410@university.edu,+92-337-9024879,2006-05-31,Male,Civil Engineering,Junior,2020-05-20,1.64,Active,Islamabad,No
+STU0411,Sana,Williams,sana.williams411@university.edu,+92-323-7365745,2003-02-28,Male,Business Administration,Junior,2023-07-13,1.52,Active,Sialkot,No
+STU0412,Hira,Miller,hira.miller412@university.edu,+92-349-6756203,2000-12-12,Female,Physics,Sophomore,2021-03-05,2.68,Active,Multan,No
+STU0413,Junaid,Kumar,junaid.kumar413@university.edu,+92-321-3200150,2002-02-04,Male,Finance,Freshman,2021-11-29,2.2,Graduated,Quetta,No
+STU0414,Iqra,Verma,iqra.verma414@university.edu,+92-319-8935405,2002-04-10,Male,Physics,Sophomore,2020-06-25,3.5,Active,Hyderabad,No
+STU0415,Sophia,Williams,sophia.williams415@university.edu,+92-329-5210645,2003-12-28,Male,Information Technology,Senior,2021-06-08,3.46,Active,Islamabad,Yes
+STU0416,Rabia,Nawaz,rabia.nawaz416@university.edu,+92-331-5358202,2003-05-06,Female,Finance,Junior,2023-03-13,1.74,Inactive,Rawalpindi,No
+STU0417,Asim,Ahmed,asim.ahmed417@university.edu,+92-348-4337963,2002-08-14,Male,Electrical Engineering,Junior,2021-08-20,3.67,Active,Faisalabad,No
+STU0418,Kavita,Agarwal,kavita.agarwal418@university.edu,+92-319-3811450,1998-11-18,Female,Economics,Senior,2023-02-08,2.22,Graduated,Sialkot,No
+STU0419,Noah,Malik,noah.malik419@university.edu,+92-330-5888148,1998-11-21,Female,Mathematics,Senior,2021-08-04,2.07,Active,Hyderabad,No
+STU0420,Ananya,Wilson,ananya.wilson420@university.edu,+92-311-3097821,2003-11-04,Male,Psychology,Junior,2021-12-26,1.92,Graduated,Lahore,No
+STU0421,Tariq,Mehta,tariq.mehta421@university.edu,+92-340-1903041,1999-02-26,Male,Electrical Engineering,Senior,2020-01-09,3.84,Inactive,Lahore,Yes
+STU0422,Saad,Taylor,saad.taylor422@university.edu,+92-334-6190378,1999-09-29,Male,Electrical Engineering,Sophomore,2023-05-04,3.83,Graduated,Quetta,No
+STU0423,Rahul,Chaudhry,rahul.chaudhry423@university.edu,+92-312-6986802,1999-06-22,Female,Biology,Senior,2024-05-14,1.93,Active,Rawalpindi,No
+STU0424,Iqra,Agarwal,iqra.agarwal424@university.edu,+92-348-8659527,1999-07-08,Female,Information Technology,Junior,2022-09-09,1.94,Active,Hyderabad,No
+STU0425,Emma,Qureshi,emma.qureshi425@university.edu,+92-319-6093108,2002-12-15,Male,Chemistry,Freshman,2021-09-19,2.53,Inactive,Islamabad,No
+STU0426,Faisal,Smith,faisal.smith426@university.edu,+92-340-6026630,2004-01-01,Male,Computer Science,Senior,2023-07-10,3.81,Active,Sialkot,No
+STU0427,James,Khan,james.khan427@university.edu,+92-345-8333427,2004-02-24,Female,Business Administration,Sophomore,2020-09-21,2.53,Active,Multan,No
+STU0428,Kamran,Nawaz,kamran.nawaz428@university.edu,+92-349-5561139,1998-11-21,Female,Economics,Junior,2023-03-04,2.1,Active,Peshawar,Yes
+STU0429,Hira,Chaudhry,hira.chaudhry429@university.edu,+92-338-5565653,2001-04-01,Female,Electrical Engineering,Sophomore,2023-03-28,2.64,Active,Karachi,No
+STU0430,Fatima,Jones,fatima.jones430@university.edu,+92-318-8355410,1998-04-01,Male,Mathematics,Sophomore,2020-03-28,2.21,Active,Islamabad,Yes
+STU0431,Uzma,Ansari,uzma.ansari431@university.edu,+92-341-7231009,2001-11-01,Female,Economics,Freshman,2021-05-31,3.46,Active,Lahore,No
+STU0432,Fatima,Hussain,fatima.hussain432@university.edu,+92-321-4224451,2006-09-13,Female,Economics,Senior,2020-01-25,2.86,Active,Lahore,No
+STU0433,Rizwan,Agarwal,rizwan.agarwal433@university.edu,+92-316-9743263,2000-10-09,Male,Information Technology,Senior,2019-11-08,2,Active,Quetta,No
+STU0434,Tariq,Ali,tariq.ali434@university.edu,+92-326-9073692,2006-05-09,Female,Management,Sophomore,2022-09-30,2.8,Active,Karachi,No
+STU0435,Sana,Javed,sana.javed435@university.edu,+92-327-3007387,2005-02-05,Female,Economics,Sophomore,2021-06-26,1.54,Active,Karachi,No
+STU0436,Vikram,Moore,vikram.moore436@university.edu,+92-320-9387252,1999-09-27,Male,Business Administration,Junior,2023-12-27,1.72,Graduated,Karachi,Yes
+STU0437,Asim,Mirza,asim.mirza437@university.edu,+92-341-4903632,2005-11-12,Female,Biology,Junior,2024-02-07,1.77,Active,Peshawar,Yes
+STU0438,Vikram,Gupta,vikram.gupta438@university.edu,+92-312-9142018,2002-01-07,Female,Information Technology,Junior,2020-06-02,2.13,Inactive,Hyderabad,No
+STU0439,Jawad,Butt,jawad.butt439@university.edu,+92-327-3690116,2004-02-05,Male,Business Administration,Sophomore,2021-06-24,3.33,Active,Quetta,No
+STU0440,Naveed,Kumar,naveed.kumar440@university.edu,+92-334-4112748,2003-02-03,Male,Computer Science,Junior,2024-01-07,3.1,Inactive,Peshawar,No
+STU0441,Rohan,Malik,rohan.malik441@university.edu,+92-343-9347489,2005-05-20,Male,Biology,Junior,2024-04-04,2.47,Active,Multan,No
+STU0442,Sana,Sheikh,sana.sheikh442@university.edu,+92-318-3997061,2003-11-14,Male,Mechanical Engineering,Sophomore,2020-01-15,1.61,Active,Hyderabad,No
+STU0443,Omar,Ali,omar.ali443@university.edu,+92-341-9821818,2004-05-27,Female,Mechanical Engineering,Freshman,2024-05-09,2.47,Active,Peshawar,Yes
+STU0444,Ali,Ansari,ali.ansari444@university.edu,+92-339-2018380,2005-05-09,Female,Psychology,Senior,2024-08-27,3.58,Active,Karachi,No
+STU0445,Rukhsana,Ali,rukhsana.ali445@university.edu,+92-323-9715516,2006-03-27,Male,Electrical Engineering,Freshman,2024-05-05,2.26,Graduated,Peshawar,No
+STU0446,Imran,Raza,imran.raza446@university.edu,+92-321-7965641,2003-11-26,Male,Mechanical Engineering,Junior,2021-01-22,2.93,Graduated,Hyderabad,No
+STU0447,William,Sheikh,william.sheikh447@university.edu,+92-342-6662526,1999-11-15,Male,Statistics,Senior,2020-09-04,2.87,Active,Faisalabad,No
+STU0448,Noah,Kumar,noah.kumar448@university.edu,+92-330-5038654,2002-08-16,Male,Statistics,Senior,2023-03-20,2.58,Inactive,Quetta,No
+STU0449,Waqas,Agarwal,waqas.agarwal449@university.edu,+92-328-1273509,2002-06-15,Male,Computer Science,Junior,2023-09-27,1.59,Active,Quetta,No
+STU0450,Rabia,Patel,rabia.patel450@university.edu,+92-327-9577712,1998-03-30,Male,Statistics,Freshman,2024-04-10,3.86,Active,Hyderabad,No
+STU0451,Nadia,Chaudhry,nadia.chaudhry451@university.edu,+92-324-5299058,2000-12-21,Female,Business Administration,Freshman,2024-08-26,2.96,Inactive,Multan,No
+STU0452,Rohan,Malik,rohan.malik452@university.edu,+92-341-2599943,2006-02-11,Female,Business Administration,Freshman,2024-02-10,2.71,Graduated,Sialkot,No
+STU0453,Zainab,Hassan,zainab.hassan453@university.edu,+92-337-7988074,2006-08-24,Male,Business Administration,Sophomore,2021-08-13,3.7,Graduated,Sialkot,Yes
+STU0454,Rahul,Gupta,rahul.gupta454@university.edu,+92-344-3509536,1998-08-10,Female,Chemistry,Sophomore,2022-08-09,1.6,Active,Karachi,No
+STU0455,Waqas,Moore,waqas.moore455@university.edu,+92-328-7615632,2004-06-14,Male,Biology,Sophomore,2020-03-03,2.06,Active,Lahore,No
+STU0456,Jawad,Hassan,jawad.hassan456@university.edu,+92-342-8289551,2004-02-24,Male,Economics,Sophomore,2021-02-19,1.71,Active,Rawalpindi,No
+STU0457,Uzma,Mehta,uzma.mehta457@university.edu,+92-343-5131319,2005-04-25,Male,Civil Engineering,Freshman,2020-10-06,2.9,Active,Multan,No
+STU0458,Sneha,Davis,sneha.davis458@university.edu,+92-333-6843636,1999-01-02,Male,Electrical Engineering,Junior,2023-06-07,2.53,Active,Sialkot,Yes
+STU0459,Kavita,Abbasi,kavita.abbasi459@university.edu,+92-338-3446428,1999-11-25,Female,Business Administration,Freshman,2023-02-14,3.55,Active,Peshawar,No
+STU0460,Nadia,Qureshi,nadia.qureshi460@university.edu,+92-349-3477610,1999-04-06,Female,Information Technology,Freshman,2019-12-21,2.11,Active,Lahore,No
+STU0461,Waqas,Smith,waqas.smith461@university.edu,+92-323-4419219,1998-04-04,Female,Business Administration,Senior,2020-11-02,3.35,Inactive,Islamabad,Yes
+STU0462,Rizwan,Wilson,rizwan.wilson462@university.edu,+92-313-5764956,2005-06-10,Male,Biology,Junior,2019-11-29,2.14,Active,Hyderabad,Yes
+STU0463,Usman,Gupta,usman.gupta463@university.edu,+92-333-2810117,2005-05-28,Male,Chemistry,Junior,2023-05-20,3.63,Graduated,Multan,No
+STU0464,Rizwan,Brown,rizwan.brown464@university.edu,+92-348-9918107,2005-12-16,Male,Electrical Engineering,Sophomore,2021-06-08,2.71,Active,Rawalpindi,No
+STU0465,Iqra,Ahmed,iqra.ahmed465@university.edu,+92-341-7600153,1998-06-12,Male,Physics,Freshman,2022-08-20,2.26,Active,Faisalabad,No
+STU0466,Rahul,Abbasi,rahul.abbasi466@university.edu,+92-326-7495644,2000-08-25,Male,Biology,Junior,2021-03-18,3.53,Active,Islamabad,No
+STU0467,Sophia,Mehta,sophia.mehta467@university.edu,+92-343-4815608,2005-05-14,Female,Mathematics,Sophomore,2020-02-27,3.32,Inactive,Islamabad,No
+STU0468,Samina,Moore,samina.moore468@university.edu,+92-318-4394202,2001-09-10,Male,Psychology,Junior,2022-09-15,1.83,Graduated,Rawalpindi,No
+STU0469,Farah,Mirza,farah.mirza469@university.edu,+92-330-2137730,2005-05-11,Male,Management,Sophomore,2022-10-31,3.79,Active,Islamabad,Yes
+STU0470,Ravi,Patel,ravi.patel470@university.edu,+92-327-3549416,2002-08-23,Male,Economics,Freshman,2021-05-14,2.61,Active,Islamabad,Yes
+STU0471,Ravi,Taylor,ravi.taylor471@university.edu,+92-324-4895376,2004-12-02,Male,Chemistry,Freshman,2023-01-23,2.92,Active,Lahore,No
+STU0472,Bilal,Brown,bilal.brown472@university.edu,+92-321-7500504,2004-10-12,Female,Psychology,Senior,2023-08-29,3.12,Active,Islamabad,No
+STU0473,Kamran,Ali,kamran.ali473@university.edu,+92-336-4733840,2002-08-01,Male,Statistics,Sophomore,2019-10-01,3.81,Active,Islamabad,No
+STU0474,Ava,Taylor,ava.taylor474@university.edu,+92-325-8173194,2003-06-30,Female,Information Technology,Freshman,2021-06-27,3.67,Inactive,Multan,No
+STU0475,Sadia,Taylor,sadia.taylor475@university.edu,+92-312-9735042,2006-04-30,Male,Civil Engineering,Senior,2022-12-30,2.84,Active,Karachi,No
+STU0476,Rukhsana,Jones,rukhsana.jones476@university.edu,+92-343-1827040,2002-06-09,Male,Information Technology,Junior,2019-11-20,2.89,Active,Multan,No
+STU0477,Kavita,Sarwar,kavita.sarwar477@university.edu,+92-313-9673311,2003-03-05,Male,Mathematics,Senior,2022-01-13,2.24,Graduated,Hyderabad,Yes
+STU0478,Rohan,Brown,rohan.brown478@university.edu,+92-344-3270069,1999-04-09,Female,Mathematics,Senior,2024-01-12,2.96,Active,Hyderabad,Yes
+STU0479,Hira,Reddy,hira.reddy479@university.edu,+92-339-2512963,2004-08-14,Female,Management,Junior,2023-08-30,3.74,Graduated,Islamabad,Yes
+STU0480,Zainab,Akhtar,zainab.akhtar480@university.edu,+92-343-7443916,2005-12-02,Male,Psychology,Senior,2023-03-22,2.41,Inactive,Multan,Yes
+STU0481,Kavita,Siddiqui,kavita.siddiqui481@university.edu,+92-319-3719990,2001-10-04,Male,Civil Engineering,Sophomore,2024-07-20,3.15,Graduated,Karachi,No
+STU0482,Samina,Abbasi,samina.abbasi482@university.edu,+92-321-2972228,2006-03-10,Male,Statistics,Sophomore,2022-03-02,2.22,Active,Sialkot,No
+STU0483,Ali,Reddy,ali.reddy483@university.edu,+92-310-9278999,2003-08-01,Male,Finance,Sophomore,2022-06-18,2.86,Inactive,Hyderabad,No
+STU0484,Junaid,Agarwal,junaid.agarwal484@university.edu,+92-345-5665960,1998-11-22,Male,Civil Engineering,Freshman,2023-01-12,1.52,Active,Islamabad,Yes
+STU0485,Priya,Singh,priya.singh485@university.edu,+92-346-6007018,1998-05-31,Female,Mathematics,Freshman,2024-06-14,1.58,Active,Lahore,No
+STU0486,Hira,Siddiqui,hira.siddiqui486@university.edu,+92-348-3976601,2005-07-15,Female,Chemistry,Junior,2023-02-03,3.15,Active,Lahore,No
+STU0487,Ahmed,Kumar,ahmed.kumar487@university.edu,+92-345-2089275,2002-04-02,Female,Finance,Senior,2020-01-17,3.4,Active,Lahore,No
+STU0488,Noor,Williams,noor.williams488@university.edu,+92-349-1976175,2002-08-22,Male,Biology,Freshman,2020-11-03,3.24,Active,Sialkot,No
+STU0489,Farah,Moore,farah.moore489@university.edu,+92-349-6936673,2001-07-20,Male,Chemistry,Senior,2022-08-12,2.94,Inactive,Hyderabad,No
+STU0490,Emma,Butt,emma.butt490@university.edu,+92-322-1026523,2004-11-01,Male,Physics,Freshman,2023-08-22,2.23,Active,Lahore,No
+STU0491,Emma,Taylor,emma.taylor491@university.edu,+92-345-4562439,2002-08-26,Male,Economics,Sophomore,2019-12-03,2.33,Graduated,Quetta,No
+STU0492,James,Malik,james.malik492@university.edu,+92-310-2909863,2001-06-14,Female,Chemistry,Junior,2022-07-04,2.87,Active,Sialkot,Yes
+STU0493,Olivia,Butt,olivia.butt493@university.edu,+92-340-8960796,2000-03-05,Male,Business Administration,Sophomore,2024-05-04,2.34,Active,Islamabad,No
+STU0494,Sophia,Jones,sophia.jones494@university.edu,+92-313-9742158,2001-10-04,Female,Psychology,Junior,2024-01-23,3.54,Inactive,Rawalpindi,Yes
+STU0495,Rabia,Davis,rabia.davis495@university.edu,+92-332-2110870,2005-09-08,Male,Business Administration,Junior,2024-02-24,3.79,Active,Faisalabad,No
+STU0496,Rahul,Jones,rahul.jones496@university.edu,+92-348-2960327,1999-11-11,Female,Civil Engineering,Junior,2023-01-23,2.47,Graduated,Karachi,No
+STU0497,Junaid,Qureshi,junaid.qureshi497@university.edu,+92-329-4626225,2003-07-29,Female,Management,Sophomore,2020-12-30,2.43,Active,Faisalabad,Yes
+STU0498,Kavita,Raza,kavita.raza498@university.edu,+92-340-9389519,1999-01-15,Male,Psychology,Sophomore,2022-07-03,1.56,Active,Hyderabad,No
+STU0499,Kavita,Patel,kavita.patel499@university.edu,+92-343-3226624,1999-08-10,Male,Statistics,Freshman,2024-07-21,1.75,Active,Multan,Yes
+STU0500,Ali,Abbasi,ali.abbasi500@university.edu,+92-315-6591674,1998-06-30,Female,Mechanical Engineering,Freshman,2024-06-02,2.99,Active,Rawalpindi,No
+STU0501,Ayesha,Davis,ayesha.davis501@university.edu,+92-330-4364763,2006-07-04,Male,Chemistry,Junior,2023-04-01,3.73,Active,Rawalpindi,No
+STU0502,Kavita,Agarwal,kavita.agarwal502@university.edu,+92-327-2920326,2005-07-11,Male,Electrical Engineering,Freshman,2021-03-12,1.87,Active,Rawalpindi,No
+STU0503,Iqra,Patel,iqra.patel503@university.edu,+92-346-5107483,2001-01-15,Male,Mathematics,Freshman,2023-08-13,3.51,Active,Sialkot,No
+STU0504,Naveed,Agarwal,naveed.agarwal504@university.edu,+92-313-2777158,1998-07-27,Female,Mathematics,Freshman,2019-10-30,2.68,Active,Multan,No
+STU0505,Hira,Moore,hira.moore505@university.edu,+92-338-6966385,2004-08-24,Female,Mechanical Engineering,Junior,2024-05-09,3.23,Active,Rawalpindi,Yes
+STU0506,Isabella,Reddy,isabella.reddy506@university.edu,+92-339-2631802,2004-05-14,Female,Mathematics,Junior,2020-03-09,3.53,Graduated,Hyderabad,No
+STU0507,Kamran,Baig,kamran.baig507@university.edu,+92-333-7577959,1999-08-12,Male,Finance,Junior,2023-02-15,2.15,Active,Hyderabad,No
+STU0508,Ayesha,Malik,ayesha.malik508@university.edu,+92-320-5735492,2003-05-01,Female,Electrical Engineering,Sophomore,2021-08-20,2.7,Inactive,Lahore,No
+STU0509,Liam,Sheikh,liam.sheikh509@university.edu,+92-329-9937987,2001-08-27,Female,Biology,Senior,2023-04-23,1.68,Inactive,Multan,No
+STU0510,Tahira,Javed,tahira.javed510@university.edu,+92-331-4493656,2004-02-23,Female,Mathematics,Senior,2022-05-15,2.46,Inactive,Faisalabad,No
+STU0511,Hira,Malik,hira.malik511@university.edu,+92-341-2918019,2006-04-17,Female,Management,Junior,2023-08-28,2.94,Inactive,Lahore,No
+STU0512,Hira,Abbasi,hira.abbasi512@university.edu,+92-348-7357071,2002-07-21,Female,Electrical Engineering,Senior,2023-01-08,1.77,Graduated,Karachi,Yes
+STU0513,Rabia,Chaudhry,rabia.chaudhry513@university.edu,+92-310-3461642,2004-07-06,Male,Management,Senior,2023-11-25,3.09,Inactive,Quetta,No
+STU0514,Tahira,Davis,tahira.davis514@university.edu,+92-330-6028724,2003-01-06,Female,Physics,Senior,2020-10-26,3.2,Graduated,Faisalabad,Yes
+STU0515,Aroha,Khan,aroha.khan515@university.edu,+92-328-2047075,2004-11-09,Female,Biology,Freshman,2021-12-06,3.62,Active,Rawalpindi,No
+STU0516,Sana,Sarwar,sana.sarwar516@university.edu,+92-335-6337290,1998-05-08,Female,Physics,Senior,2022-02-01,3.26,Active,Multan,No
+STU0517,Arjun,Butt,arjun.butt517@university.edu,+92-333-8000050,2003-04-30,Male,Mathematics,Junior,2020-09-20,2.89,Graduated,Islamabad,No
+STU0518,Ali,Malik,ali.malik518@university.edu,+92-341-8327199,2005-04-09,Male,Computer Science,Freshman,2020-06-21,3.3,Active,Multan,No
+STU0519,Sophia,Moore,sophia.moore519@university.edu,+92-337-8550515,2002-10-10,Female,Civil Engineering,Junior,2020-09-03,2.64,Active,Islamabad,No
+STU0520,Zubair,Khan,zubair.khan520@university.edu,+92-342-5517272,2004-06-25,Female,Psychology,Junior,2024-05-31,3.33,Active,Karachi,No
+STU0521,Pooja,Kumar,pooja.kumar521@university.edu,+92-315-3383832,1999-04-09,Female,Civil Engineering,Senior,2022-05-14,3.9,Inactive,Lahore,Yes
+STU0522,Amna,Smith,amna.smith522@university.edu,+92-314-6242875,2005-01-27,Male,Information Technology,Junior,2023-05-22,3.9,Inactive,Karachi,No
+STU0523,Madiha,Brown,madiha.brown523@university.edu,+92-332-5942868,2003-04-06,Female,Civil Engineering,Sophomore,2023-10-12,2.33,Active,Sialkot,No
+STU0524,Rohan,Davis,rohan.davis524@university.edu,+92-320-1866037,2000-12-02,Female,Computer Science,Freshman,2023-03-12,2.68,Active,Hyderabad,Yes
+STU0525,Bilal,Brown,bilal.brown525@university.edu,+92-318-5713926,1998-11-11,Female,Finance,Junior,2024-01-23,2.19,Active,Lahore,No
+STU0526,Mason,Wilson,mason.wilson526@university.edu,+92-321-5383091,2006-04-15,Male,Mathematics,Senior,2023-05-12,2.62,Active,Rawalpindi,Yes
+STU0527,Noor,Qureshi,noor.qureshi527@university.edu,+92-341-7928115,1999-08-18,Female,Civil Engineering,Sophomore,2024-04-09,1.89,Graduated,Hyderabad,No
+STU0528,Rabia,Davis,rabia.davis528@university.edu,+92-326-2946062,2006-03-27,Male,Finance,Sophomore,2021-08-07,1.64,Active,Multan,No
+STU0529,Samina,Smith,samina.smith529@university.edu,+92-334-8962291,2006-05-15,Female,Statistics,Sophomore,2022-08-26,2.08,Inactive,Multan,Yes
+STU0530,Faisal,Agarwal,faisal.agarwal530@university.edu,+92-312-2633502,2002-04-14,Female,Mechanical Engineering,Senior,2021-06-08,3.9,Inactive,Quetta,No
+STU0531,Maria,Hussain,maria.hussain531@university.edu,+92-335-8736118,2006-12-31,Male,Electrical Engineering,Sophomore,2021-02-04,3.14,Inactive,Faisalabad,No
+STU0532,Ahmed,Miller,ahmed.miller532@university.edu,+92-310-7899609,1998-02-13,Male,Mechanical Engineering,Freshman,2019-09-18,3.58,Graduated,Hyderabad,No
+STU0533,Kamran,Sarwar,kamran.sarwar533@university.edu,+92-315-1954320,2000-10-28,Male,Physics,Freshman,2019-11-09,1.56,Graduated,Lahore,Yes
+STU0534,Noah,Moore,noah.moore534@university.edu,+92-346-4099902,1999-06-17,Male,Economics,Sophomore,2023-05-07,3.41,Active,Quetta,No
+STU0535,Arjun,Malik,arjun.malik535@university.edu,+92-330-5317391,2005-03-01,Male,Psychology,Freshman,2021-03-20,3.42,Active,Karachi,No
+STU0536,Rizwan,Sharma,rizwan.sharma536@university.edu,+92-338-2164313,1998-09-04,Female,Chemistry,Sophomore,2024-03-22,2.16,Inactive,Multan,No
+STU0537,Priya,Johnson,priya.johnson537@university.edu,+92-323-2782574,1999-03-21,Female,Mathematics,Junior,2022-09-12,3.42,Active,Karachi,Yes
+STU0538,Usman,Davis,usman.davis538@university.edu,+92-341-3497360,2006-02-28,Male,Chemistry,Freshman,2024-01-09,2.61,Graduated,Multan,No
+STU0539,Nadia,Sharma,nadia.sharma539@university.edu,+92-341-9021848,2002-05-22,Female,Civil Engineering,Senior,2019-09-08,2.79,Graduated,Lahore,No
+STU0540,Ali,Gupta,ali.gupta540@university.edu,+92-346-9980912,2005-09-24,Female,Finance,Junior,2024-01-15,2.71,Graduated,Quetta,No
+STU0541,Fatima,Qureshi,fatima.qureshi541@university.edu,+92-315-8711468,2002-02-05,Female,Biology,Sophomore,2024-06-13,3.9,Active,Rawalpindi,Yes
+STU0542,Rizwan,Raza,rizwan.raza542@university.edu,+92-332-9162175,2001-05-09,Male,Information Technology,Senior,2021-11-07,3.74,Graduated,Peshawar,No
+STU0543,Hassan,Raza,hassan.raza543@university.edu,+92-334-2056840,1998-04-14,Female,Information Technology,Senior,2022-12-28,2.1,Inactive,Hyderabad,Yes
+STU0544,Hassan,Sharma,hassan.sharma544@university.edu,+92-335-2982850,1998-08-18,Male,Business Administration,Senior,2024-01-31,3.3,Graduated,Rawalpindi,No
+STU0545,Ananya,Wilson,ananya.wilson545@university.edu,+92-319-9202292,2000-08-12,Male,Management,Senior,2020-01-26,1.59,Inactive,Karachi,No
+STU0546,Vikram,Chaudhry,vikram.chaudhry546@university.edu,+92-329-2632292,1998-02-28,Female,Mathematics,Sophomore,2023-03-19,1.62,Inactive,Lahore,Yes
+STU0547,Sana,Johnson,sana.johnson547@university.edu,+92-322-8150641,2004-09-03,Female,Statistics,Senior,2023-02-12,2.05,Active,Lahore,No
+STU0548,Ahmed,Ansari,ahmed.ansari548@university.edu,+92-314-3025773,2006-07-28,Female,Computer Science,Sophomore,2022-12-28,1.93,Active,Islamabad,No
+STU0549,Iqra,Siddiqui,iqra.siddiqui549@university.edu,+92-316-7310431,2002-12-02,Male,Physics,Freshman,2022-12-05,1.6,Active,Lahore,Yes
+STU0550,Ali,Butt,ali.butt550@university.edu,+92-328-7983050,1999-01-01,Female,Information Technology,Sophomore,2023-04-27,2.98,Active,Islamabad,No
+STU0551,Rukhsana,Agarwal,rukhsana.agarwal551@university.edu,+92-312-4019906,2002-08-15,Female,Physics,Freshman,2020-08-23,3.03,Graduated,Quetta,No
+STU0552,Junaid,Khan,junaid.khan552@university.edu,+92-343-2605308,2004-04-03,Female,Physics,Sophomore,2020-09-28,1.79,Active,Peshawar,No
+STU0553,Fatima,Raza,fatima.raza553@university.edu,+92-340-9346913,1999-04-07,Male,Statistics,Sophomore,2020-07-02,3.21,Graduated,Karachi,Yes
+STU0554,Priya,Kumar,priya.kumar554@university.edu,+92-349-8602555,2001-03-13,Male,Physics,Freshman,2022-02-07,2.13,Graduated,Karachi,No
+STU0555,Tariq,Ahmed,tariq.ahmed555@university.edu,+92-325-8462856,2003-06-10,Female,Biology,Senior,2020-04-25,1.68,Active,Faisalabad,No
+STU0556,Kavita,Akhtar,kavita.akhtar556@university.edu,+92-336-4354702,2001-08-28,Female,Physics,Sophomore,2020-03-19,2.09,Active,Hyderabad,No
+STU0557,Fatima,Verma,fatima.verma557@university.edu,+92-334-7266039,1999-08-17,Male,Physics,Senior,2023-01-31,2.64,Graduated,Peshawar,No
+STU0558,Maria,Raza,maria.raza558@university.edu,+92-313-5707756,2001-10-07,Male,Mathematics,Freshman,2019-11-05,3.23,Active,Hyderabad,No
+STU0559,Tariq,Sharma,tariq.sharma559@university.edu,+92-349-3851044,2000-06-19,Male,Management,Freshman,2021-04-27,3.01,Active,Rawalpindi,No
+STU0560,Ava,Ansari,ava.ansari560@university.edu,+92-310-8182500,2004-08-20,Male,Psychology,Sophomore,2024-05-11,2.66,Active,Multan,No
+STU0561,Sophia,Wilson,sophia.wilson561@university.edu,+92-336-1741958,1999-09-03,Male,Management,Senior,2022-11-18,3.75,Graduated,Rawalpindi,Yes
+STU0562,Farah,Williams,farah.williams562@university.edu,+92-316-8590706,2002-06-04,Female,Psychology,Sophomore,2024-03-16,3.5,Active,Rawalpindi,Yes
+STU0563,Vikram,Joshi,vikram.joshi563@university.edu,+92-315-1267263,2000-06-11,Female,Mathematics,Junior,2021-09-04,2.24,Active,Hyderabad,Yes
+STU0564,Madiha,Reddy,madiha.reddy564@university.edu,+92-321-7214624,2006-08-28,Female,Mathematics,Freshman,2024-07-26,3.26,Graduated,Lahore,No
+STU0565,Sophia,Sharma,sophia.sharma565@university.edu,+92-327-4475340,2003-12-15,Male,Computer Science,Junior,2021-04-30,2.56,Graduated,Karachi,No
+STU0566,William,Hassan,william.hassan566@university.edu,+92-312-7133266,1999-03-31,Female,Economics,Sophomore,2021-09-18,2.66,Graduated,Rawalpindi,Yes
+STU0567,Iqra,Ansari,iqra.ansari567@university.edu,+92-340-4519758,1999-07-21,Male,Business Administration,Junior,2021-01-01,2.85,Active,Quetta,No
+STU0568,Maria,Hassan,maria.hassan568@university.edu,+92-342-9836267,1998-09-17,Male,Business Administration,Senior,2021-08-08,2.63,Graduated,Rawalpindi,No
+STU0569,Waqas,Taylor,waqas.taylor569@university.edu,+92-314-4160048,2002-02-16,Female,Statistics,Freshman,2023-06-10,3.86,Active,Multan,No
+STU0570,Faisal,Malik,faisal.malik570@university.edu,+92-319-9327014,1999-03-24,Male,Mathematics,Sophomore,2021-03-19,1.78,Inactive,Karachi,No
+STU0571,Junaid,Jones,junaid.jones571@university.edu,+92-311-5890840,1999-06-25,Male,Psychology,Freshman,2021-08-11,2.55,Active,Peshawar,No
+STU0572,Junaid,Wilson,junaid.wilson572@university.edu,+92-341-9894713,2001-11-05,Female,Mechanical Engineering,Senior,2023-04-16,3.47,Active,Sialkot,No
+STU0573,Sophia,Abbasi,sophia.abbasi573@university.edu,+92-333-5834292,1999-12-05,Male,Statistics,Sophomore,2021-02-14,2.07,Active,Quetta,No
+STU0574,Tariq,Taylor,tariq.taylor574@university.edu,+92-321-3575047,1999-10-21,Male,Information Technology,Sophomore,2022-09-01,2.21,Active,Karachi,No
+STU0575,Jawad,Chaudhry,jawad.chaudhry575@university.edu,+92-345-1581986,2002-12-11,Female,Chemistry,Junior,2021-09-27,1.96,Active,Faisalabad,No
+STU0576,Naveed,Siddiqui,naveed.siddiqui576@university.edu,+92-335-9378825,2003-12-26,Male,Chemistry,Senior,2020-05-06,3.8,Active,Islamabad,Yes
+STU0577,Ananya,Jones,ananya.jones577@university.edu,+92-340-5862493,2003-09-10,Male,Business Administration,Senior,2023-04-18,3.26,Active,Lahore,No
+STU0578,Sophia,Ali,sophia.ali578@university.edu,+92-311-7738231,1999-07-26,Male,Mechanical Engineering,Senior,2022-10-03,1.79,Active,Lahore,No
+STU0579,Fatima,Moore,fatima.moore579@university.edu,+92-327-4283564,2005-03-11,Male,Physics,Freshman,2022-12-08,2.82,Inactive,Hyderabad,Yes
+STU0580,Shahid,Mehta,shahid.mehta580@university.edu,+92-342-1940322,2000-03-07,Female,Psychology,Senior,2021-06-12,3.01,Active,Multan,No
+STU0581,Rizwan,Kumar,rizwan.kumar581@university.edu,+92-338-2469661,1998-02-19,Male,Chemistry,Senior,2021-08-07,2.38,Graduated,Multan,No
+STU0582,Faisal,Siddiqui,faisal.siddiqui582@university.edu,+92-336-3341557,2006-03-01,Male,Management,Sophomore,2022-01-16,3.32,Active,Quetta,No
+STU0583,Ava,Williams,ava.williams583@university.edu,+92-315-1111046,2001-10-05,Female,Electrical Engineering,Junior,2022-12-23,3.39,Active,Islamabad,No
+STU0584,Pooja,Davis,pooja.davis584@university.edu,+92-334-5856386,2006-06-21,Female,Management,Freshman,2020-06-07,2,Active,Sialkot,No
+STU0585,Uzma,Miller,uzma.miller585@university.edu,+92-310-3584093,2006-04-19,Female,Psychology,Junior,2020-12-03,1.57,Graduated,Hyderabad,Yes
+STU0586,Priya,Sarwar,priya.sarwar586@university.edu,+92-325-1477187,2002-09-05,Male,Mathematics,Junior,2022-06-04,3.77,Active,Lahore,No
+STU0587,Aroha,Smith,aroha.smith587@university.edu,+92-340-3006281,2004-05-05,Female,Economics,Freshman,2024-07-14,2.14,Active,Islamabad,Yes
+STU0588,Nadia,Patel,nadia.patel588@university.edu,+92-320-1887318,2003-03-04,Female,Management,Junior,2023-07-21,1.84,Active,Faisalabad,Yes
+STU0589,Faisal,Sarwar,faisal.sarwar589@university.edu,+92-321-2585592,2003-12-10,Male,Mechanical Engineering,Junior,2020-02-05,2.78,Active,Quetta,No
+STU0590,Sneha,Kumar,sneha.kumar590@university.edu,+92-319-1216386,1999-01-28,Male,Biology,Junior,2022-12-01,2.38,Active,Hyderabad,No
+STU0591,Noor,Siddiqui,noor.siddiqui591@university.edu,+92-322-9818990,1999-02-24,Male,Physics,Senior,2020-07-13,2.76,Active,Lahore,Yes
+STU0592,Liam,Chaudhry,liam.chaudhry592@university.edu,+92-333-3332267,1998-03-13,Female,Psychology,Junior,2021-08-14,2.28,Active,Quetta,Yes
+STU0593,Ananya,Akhtar,ananya.akhtar593@university.edu,+92-324-6157791,2000-06-29,Male,Mathematics,Sophomore,2024-06-20,3.24,Active,Lahore,No
+STU0594,Vikram,Akhtar,vikram.akhtar594@university.edu,+92-337-1713315,1998-11-15,Male,Computer Science,Freshman,2024-01-04,2.71,Active,Rawalpindi,Yes
+STU0595,Adeel,Akhtar,adeel.akhtar595@university.edu,+92-310-2619061,2000-11-02,Male,Computer Science,Sophomore,2020-01-14,2.25,Inactive,Peshawar,No
+STU0596,Arjun,Singh,arjun.singh596@university.edu,+92-327-6835728,1998-04-30,Female,Electrical Engineering,Sophomore,2020-06-25,3.61,Inactive,Sialkot,No
+STU0597,Shahid,Davis,shahid.davis597@university.edu,+92-310-9872441,1998-10-07,Male,Electrical Engineering,Sophomore,2024-04-05,2.95,Active,Islamabad,Yes
+STU0598,Rohan,Sheikh,rohan.sheikh598@university.edu,+92-340-7148229,2000-05-26,Male,Management,Senior,2022-06-29,3.63,Graduated,Lahore,No
+STU0599,Olivia,Singh,olivia.singh599@university.edu,+92-336-2893232,2002-04-04,Female,Economics,Freshman,2020-11-12,2.79,Active,Lahore,No
+STU0600,Uzma,Kumar,uzma.kumar600@university.edu,+92-315-6504863,2005-11-26,Female,Chemistry,Freshman,2022-10-16,3.31,Active,Quetta,No
+STU0601,Zubair,Abbasi,zubair.abbasi601@university.edu,+92-336-5875279,2005-09-15,Female,Finance,Sophomore,2022-02-26,2.06,Active,Hyderabad,No
+STU0602,Hira,Khan,hira.khan602@university.edu,+92-338-9768819,2005-07-24,Male,Psychology,Freshman,2023-06-08,1.76,Active,Multan,No
+STU0603,Vikram,Wilson,vikram.wilson603@university.edu,+92-314-7102041,1999-02-21,Male,Information Technology,Junior,2024-09-01,3.94,Active,Sialkot,No
+STU0604,Sana,Baig,sana.baig604@university.edu,+92-347-5579723,2002-10-06,Female,Information Technology,Junior,2022-06-19,2.2,Active,Sialkot,No
+STU0605,Uzma,Brown,uzma.brown605@university.edu,+92-317-5205877,2001-02-16,Female,Mathematics,Senior,2023-12-21,2.64,Active,Islamabad,Yes
+STU0606,Omar,Hassan,omar.hassan606@university.edu,+92-321-7419516,1998-10-07,Female,Psychology,Sophomore,2023-06-20,1.57,Active,Sialkot,Yes
+STU0607,Ravi,Malik,ravi.malik607@university.edu,+92-339-4387852,2005-05-31,Female,Statistics,Senior,2022-07-31,3.42,Active,Rawalpindi,No
+STU0608,Naveed,Sharma,naveed.sharma608@university.edu,+92-312-8221021,2004-01-24,Male,Biology,Senior,2019-10-07,3.88,Active,Faisalabad,No
+STU0609,Waqas,Reddy,waqas.reddy609@university.edu,+92-329-3753883,1998-05-28,Female,Computer Science,Senior,2020-08-28,2.89,Active,Quetta,No
+STU0610,Uzma,Akhtar,uzma.akhtar610@university.edu,+92-344-8882244,2004-05-19,Female,Mechanical Engineering,Sophomore,2022-06-01,3.15,Inactive,Karachi,No
+STU0611,Saad,Johnson,saad.johnson611@university.edu,+92-328-6376808,2004-08-17,Male,Economics,Freshman,2023-02-15,3.19,Inactive,Karachi,No
+STU0612,Olivia,Kumar,olivia.kumar612@university.edu,+92-331-7384961,2001-11-29,Male,Statistics,Senior,2023-10-29,2.96,Active,Faisalabad,No
+STU0613,Asim,Hassan,asim.hassan613@university.edu,+92-329-2425085,2005-06-01,Male,Physics,Junior,2021-01-20,2.09,Active,Faisalabad,No
+STU0614,Ayesha,Jones,ayesha.jones614@university.edu,+92-337-9636236,2001-08-28,Female,Computer Science,Junior,2022-04-01,3.14,Active,Hyderabad,Yes
+STU0615,Ahmed,Gupta,ahmed.gupta615@university.edu,+92-341-2678672,2004-05-25,Male,Economics,Junior,2021-06-22,2.93,Active,Rawalpindi,No
+STU0616,Tariq,Taylor,tariq.taylor616@university.edu,+92-314-9989803,2001-05-11,Male,Business Administration,Junior,2022-02-09,2,Active,Karachi,No
+STU0617,Jawad,Mehta,jawad.mehta617@university.edu,+92-347-2589366,2000-07-14,Female,Civil Engineering,Junior,2023-10-31,3.89,Active,Sialkot,No
+STU0618,Farah,Ansari,farah.ansari618@university.edu,+92-329-9466446,2001-11-23,Female,Statistics,Senior,2020-02-05,3.13,Graduated,Rawalpindi,No
+STU0619,Imran,Joshi,imran.joshi619@university.edu,+92-345-4029979,2002-07-06,Male,Chemistry,Sophomore,2023-03-03,2.79,Inactive,Hyderabad,No
+STU0620,Arjun,Reddy,arjun.reddy620@university.edu,+92-349-8276689,2001-01-02,Male,Management,Sophomore,2023-03-30,2.83,Active,Hyderabad,No
+STU0621,Amna,Mirza,amna.mirza621@university.edu,+92-337-7883025,2006-05-16,Female,Mechanical Engineering,Freshman,2023-12-16,2.25,Graduated,Peshawar,No
+STU0622,Maria,Sarwar,maria.sarwar622@university.edu,+92-325-7809300,2005-03-31,Male,Mathematics,Freshman,2021-02-07,3.22,Active,Peshawar,Yes
+STU0623,Amna,Abbasi,amna.abbasi623@university.edu,+92-337-1620819,2003-03-17,Male,Psychology,Sophomore,2022-10-21,3.98,Active,Islamabad,Yes
+STU0624,Saad,Hussain,saad.hussain624@university.edu,+92-312-9151075,2005-05-21,Male,Biology,Freshman,2020-08-26,3.11,Active,Faisalabad,No
+STU0625,Ava,Malik,ava.malik625@university.edu,+92-315-7658793,2002-07-26,Male,Management,Sophomore,2021-09-14,3.18,Active,Sialkot,Yes
+STU0626,Rukhsana,Wilson,rukhsana.wilson626@university.edu,+92-315-4994266,2006-09-10,Male,Management,Junior,2022-08-11,2.13,Active,Sialkot,No
+STU0627,Emma,Javed,emma.javed627@university.edu,+92-323-5606139,2002-09-29,Female,Physics,Senior,2020-06-22,1.77,Active,Sialkot,Yes
+STU0628,Uzma,Jones,uzma.jones628@university.edu,+92-337-8966730,2002-03-15,Male,Information Technology,Junior,2020-04-19,2.29,Active,Faisalabad,No
+STU0629,Pooja,Kumar,pooja.kumar629@university.edu,+92-348-1584005,2001-06-16,Male,Computer Science,Sophomore,2023-04-14,3.92,Active,Rawalpindi,No
+STU0630,Samina,Kumar,samina.kumar630@university.edu,+92-338-7517462,2005-09-07,Male,Electrical Engineering,Senior,2022-08-31,3.67,Active,Quetta,Yes
+STU0631,Isabella,Javed,isabella.javed631@university.edu,+92-338-6321470,2001-05-03,Female,Physics,Freshman,2024-06-26,3.73,Active,Lahore,No
+STU0632,Adeel,Joshi,adeel.joshi632@university.edu,+92-316-3690114,2001-09-24,Female,Information Technology,Freshman,2022-01-13,3.69,Active,Multan,No
+STU0633,Madiha,Ahmed,madiha.ahmed633@university.edu,+92-338-3283248,2006-07-19,Male,Computer Science,Senior,2023-04-06,3.1,Active,Quetta,No
+STU0634,Jawad,Qureshi,jawad.qureshi634@university.edu,+92-318-7883963,1999-03-30,Female,Mathematics,Senior,2021-01-24,2.79,Active,Islamabad,No
+STU0635,Hira,Wilson,hira.wilson635@university.edu,+92-336-7167297,2001-09-03,Male,Statistics,Senior,2021-03-31,2,Active,Sialkot,No
+STU0636,Ayesha,Ahmed,ayesha.ahmed636@university.edu,+92-315-8758202,2004-04-06,Male,Mechanical Engineering,Junior,2023-02-05,3.07,Graduated,Islamabad,Yes
+STU0637,Sadia,Taylor,sadia.taylor637@university.edu,+92-333-3854188,2002-10-23,Male,Civil Engineering,Freshman,2021-02-14,1.87,Graduated,Rawalpindi,No
+STU0638,Kavita,Reddy,kavita.reddy638@university.edu,+92-323-4196800,2005-07-22,Female,Psychology,Junior,2020-04-30,2.06,Graduated,Hyderabad,No
+STU0639,Bilal,Verma,bilal.verma639@university.edu,+92-328-4176986,2000-04-26,Female,Civil Engineering,Sophomore,2020-11-15,3.99,Active,Islamabad,Yes
+STU0640,Faisal,Nawaz,faisal.nawaz640@university.edu,+92-333-8686718,2000-08-22,Male,Civil Engineering,Freshman,2022-03-12,3.77,Active,Islamabad,No
+STU0641,Vikram,Mehta,vikram.mehta641@university.edu,+92-337-5298752,2005-09-14,Male,Physics,Freshman,2023-08-31,2.46,Inactive,Karachi,Yes
+STU0642,Noor,Javed,noor.javed642@university.edu,+92-348-1763562,2003-04-13,Male,Management,Junior,2021-08-26,3.99,Inactive,Sialkot,No
+STU0643,Samina,Mehta,samina.mehta643@university.edu,+92-345-1689962,2005-07-12,Male,Business Administration,Junior,2020-05-28,3.92,Active,Rawalpindi,No
+STU0644,Isabella,Sharma,isabella.sharma644@university.edu,+92-343-8263354,2003-04-02,Male,Mathematics,Junior,2020-03-02,2.29,Active,Faisalabad,Yes
+STU0645,Bilal,Johnson,bilal.johnson645@university.edu,+92-328-5416038,2001-02-24,Female,Information Technology,Junior,2021-09-08,3.82,Active,Islamabad,No
+STU0646,Ananya,Johnson,ananya.johnson646@university.edu,+92-338-1892920,2006-07-26,Male,Mathematics,Sophomore,2022-10-13,3.63,Active,Peshawar,No
+STU0647,Hassan,Smith,hassan.smith647@university.edu,+92-317-9303225,2000-12-01,Male,Mathematics,Senior,2023-08-16,2.67,Active,Rawalpindi,No
+STU0648,Madiha,Johnson,madiha.johnson648@university.edu,+92-317-6865386,1999-04-06,Male,Finance,Sophomore,2023-09-14,3.67,Active,Islamabad,No
+STU0649,Ananya,Brown,ananya.brown649@university.edu,+92-323-1069218,2001-01-22,Male,Civil Engineering,Senior,2024-08-29,3.16,Active,Peshawar,No
+STU0650,Sneha,Sheikh,sneha.sheikh650@university.edu,+92-317-7613071,2001-09-08,Female,Computer Science,Freshman,2021-04-05,3.2,Active,Islamabad,Yes
+STU0651,Zainab,Reddy,zainab.reddy651@university.edu,+92-327-1097397,2005-12-08,Female,Mechanical Engineering,Freshman,2022-05-10,2.64,Graduated,Sialkot,No
+STU0652,Ahmed,Davis,ahmed.davis652@university.edu,+92-328-6421907,1999-06-14,Male,Physics,Freshman,2024-07-03,1.62,Inactive,Sialkot,No
+STU0653,Zainab,Mehta,zainab.mehta653@university.edu,+92-335-2496331,2000-11-11,Male,Mathematics,Sophomore,2021-01-04,3.91,Active,Multan,No
+STU0654,Faisal,Mirza,faisal.mirza654@university.edu,+92-329-3202624,1999-05-09,Female,Chemistry,Freshman,2022-06-02,3.5,Active,Rawalpindi,No
+STU0655,Uzma,Agarwal,uzma.agarwal655@university.edu,+92-337-2513679,2002-05-09,Female,Psychology,Junior,2021-03-03,2.91,Inactive,Islamabad,No
+STU0656,Rahul,Verma,rahul.verma656@university.edu,+92-339-4761958,1999-01-16,Male,Computer Science,Senior,2022-07-18,2.35,Inactive,Rawalpindi,Yes
+STU0657,Faisal,Reddy,faisal.reddy657@university.edu,+92-319-3143956,2002-11-27,Female,Electrical Engineering,Sophomore,2024-02-28,2.69,Inactive,Multan,No
+STU0658,Jawad,Hassan,jawad.hassan658@university.edu,+92-342-8128865,2004-03-06,Female,Electrical Engineering,Freshman,2019-12-02,2.78,Active,Sialkot,No
+STU0659,Asim,Nawaz,asim.nawaz659@university.edu,+92-317-8765820,2004-07-26,Male,Electrical Engineering,Sophomore,2023-12-23,2.76,Active,Karachi,Yes
+STU0660,Junaid,Abbasi,junaid.abbasi660@university.edu,+92-338-5447210,2001-07-09,Female,Civil Engineering,Sophomore,2023-09-22,2.64,Active,Islamabad,Yes
+STU0661,Ananya,Moore,ananya.moore661@university.edu,+92-344-1300567,2000-11-28,Male,Finance,Senior,2023-06-11,1.77,Active,Karachi,No
+STU0662,Priya,Smith,priya.smith662@university.edu,+92-348-9165848,2003-02-28,Female,Information Technology,Junior,2021-12-08,3.67,Graduated,Multan,No
+STU0663,Zainab,Chaudhry,zainab.chaudhry663@university.edu,+92-311-4157826,1999-07-08,Male,Computer Science,Sophomore,2020-09-25,1.78,Active,Islamabad,No
+STU0664,Farah,Jones,farah.jones664@university.edu,+92-319-8952217,2000-02-21,Female,Electrical Engineering,Freshman,2021-05-09,3.42,Active,Islamabad,No
+STU0665,Ananya,Agarwal,ananya.agarwal665@university.edu,+92-347-5070650,2003-06-10,Male,Psychology,Junior,2019-10-11,3.65,Inactive,Multan,Yes
+STU0666,Noor,Khan,noor.khan666@university.edu,+92-336-9316519,1999-02-25,Female,Mechanical Engineering,Freshman,2024-06-01,3.28,Active,Multan,No
+STU0667,Shahid,Wilson,shahid.wilson667@university.edu,+92-341-4890733,2006-02-16,Male,Civil Engineering,Freshman,2023-06-21,3.76,Active,Sialkot,No
+STU0668,Iqra,Malik,iqra.malik668@university.edu,+92-340-2961940,2001-01-02,Female,Management,Junior,2023-04-20,2.54,Active,Multan,Yes
+STU0669,Tariq,Sarwar,tariq.sarwar669@university.edu,+92-324-9516717,2006-02-22,Male,Physics,Junior,2022-04-19,2.36,Inactive,Hyderabad,No
+STU0670,William,Sarwar,william.sarwar670@university.edu,+92-333-8924295,2006-02-09,Male,Information Technology,Sophomore,2021-11-08,3.9,Active,Lahore,No
+STU0671,Bilal,Butt,bilal.butt671@university.edu,+92-336-9283332,2000-03-28,Female,Mathematics,Sophomore,2023-01-23,2.73,Active,Rawalpindi,Yes
+STU0672,Ayesha,Singh,ayesha.singh672@university.edu,+92-342-1536367,2000-12-04,Male,Business Administration,Junior,2023-06-18,1.9,Active,Lahore,No
+STU0673,Sana,Miller,sana.miller673@university.edu,+92-332-1783099,2000-07-06,Female,Psychology,Sophomore,2021-02-10,3.98,Graduated,Rawalpindi,Yes
+STU0674,Pooja,Hassan,pooja.hassan674@university.edu,+92-317-2776570,2002-11-29,Male,Statistics,Freshman,2022-03-25,3.91,Inactive,Lahore,No
+STU0675,Rahul,Akhtar,rahul.akhtar675@university.edu,+92-328-8407441,2000-04-21,Female,Management,Freshman,2021-09-10,1.89,Active,Faisalabad,No
+STU0676,Liam,Chaudhry,liam.chaudhry676@university.edu,+92-336-1110521,1999-05-19,Male,Finance,Senior,2020-10-18,2.6,Active,Quetta,No
+STU0677,Zainab,Hussain,zainab.hussain677@university.edu,+92-325-3543614,2002-03-06,Female,Information Technology,Sophomore,2023-11-24,2.54,Active,Multan,No
+STU0678,Mason,Joshi,mason.joshi678@university.edu,+92-333-1499339,2003-02-23,Female,Finance,Sophomore,2022-07-24,3.49,Active,Rawalpindi,Yes
+STU0679,Zainab,Sharma,zainab.sharma679@university.edu,+92-313-7597913,2001-07-13,Male,Economics,Sophomore,2023-12-30,1.91,Inactive,Karachi,No
+STU0680,Junaid,Mehta,junaid.mehta680@university.edu,+92-330-6774002,2005-08-20,Male,Information Technology,Junior,2022-10-08,3.68,Inactive,Sialkot,No
+STU0681,Vikram,Mehta,vikram.mehta681@university.edu,+92-349-8417942,2003-01-02,Female,Mechanical Engineering,Senior,2020-10-25,3.72,Active,Quetta,Yes
+STU0682,Hassan,Jones,hassan.jones682@university.edu,+92-318-9732032,2001-10-02,Female,Economics,Sophomore,2023-09-25,3.3,Active,Rawalpindi,No
+STU0683,Rukhsana,Sharma,rukhsana.sharma683@university.edu,+92-344-5340101,2006-06-28,Male,Mechanical Engineering,Junior,2020-07-24,1.56,Graduated,Multan,Yes
+STU0684,Rohan,Hassan,rohan.hassan684@university.edu,+92-317-1800824,2002-03-08,Male,Chemistry,Senior,2023-03-08,2.77,Active,Sialkot,Yes
+STU0685,Madiha,Sharma,madiha.sharma685@university.edu,+92-346-9947098,2000-08-25,Male,Statistics,Junior,2023-11-06,3.97,Active,Quetta,No
+STU0686,Pooja,Gupta,pooja.gupta686@university.edu,+92-343-4230541,2003-10-30,Female,Information Technology,Senior,2021-01-20,1.76,Active,Islamabad,No
+STU0687,Olivia,Joshi,olivia.joshi687@university.edu,+92-318-8990200,1998-12-02,Male,Electrical Engineering,Senior,2020-01-06,2.56,Active,Faisalabad,No
+STU0688,Aroha,Miller,aroha.miller688@university.edu,+92-347-9368933,2003-10-27,Female,Statistics,Senior,2021-11-17,3.68,Graduated,Hyderabad,No
+STU0689,Liam,Siddiqui,liam.siddiqui689@university.edu,+92-339-3170723,1999-08-15,Male,Biology,Sophomore,2020-05-18,2.71,Active,Hyderabad,Yes
+STU0690,Ananya,Siddiqui,ananya.siddiqui690@university.edu,+92-336-2851133,2004-04-08,Male,Business Administration,Junior,2020-05-01,3,Inactive,Quetta,Yes
+STU0691,Rukhsana,Mirza,rukhsana.mirza691@university.edu,+92-329-5932187,1999-04-28,Female,Business Administration,Freshman,2021-05-17,3.98,Active,Islamabad,No
+STU0692,Fatima,Abbasi,fatima.abbasi692@university.edu,+92-341-1034993,2001-03-07,Male,Physics,Junior,2020-09-09,3.55,Active,Karachi,No
+STU0693,Adeel,Davis,adeel.davis693@university.edu,+92-334-8972995,2001-06-22,Male,Civil Engineering,Sophomore,2022-03-15,3.75,Inactive,Hyderabad,No
+STU0694,Arjun,Agarwal,arjun.agarwal694@university.edu,+92-349-7872422,1999-09-03,Female,Finance,Sophomore,2023-09-30,2.31,Active,Faisalabad,Yes
+STU0695,Arjun,Agarwal,arjun.agarwal695@university.edu,+92-320-1416143,2006-04-03,Female,Chemistry,Freshman,2023-04-15,1.72,Graduated,Rawalpindi,Yes
+STU0696,Imran,Taylor,imran.taylor696@university.edu,+92-346-9753576,2004-01-29,Male,Civil Engineering,Senior,2023-11-30,1.63,Inactive,Karachi,Yes
+STU0697,Arjun,Jones,arjun.jones697@university.edu,+92-325-8452933,2000-01-07,Male,Computer Science,Junior,2021-03-17,3.47,Active,Sialkot,Yes
+STU0698,Uzma,Ahmed,uzma.ahmed698@university.edu,+92-343-6324793,2001-10-24,Female,Economics,Junior,2020-09-04,2.54,Active,Lahore,Yes
+STU0699,Naveed,Siddiqui,naveed.siddiqui699@university.edu,+92-315-3587505,2001-03-14,Female,Mathematics,Senior,2020-09-09,2.14,Graduated,Islamabad,Yes
+STU0700,Tahira,Patel,tahira.patel700@university.edu,+92-334-2656653,2000-01-14,Female,Computer Science,Sophomore,2023-08-31,1.65,Active,Faisalabad,No
+STU0701,Rizwan,Akhtar,rizwan.akhtar701@university.edu,+92-347-4967662,1998-08-01,Female,Physics,Senior,2021-01-03,3.38,Active,Quetta,Yes
+STU0702,Ahmed,Reddy,ahmed.reddy702@university.edu,+92-336-4921514,2004-03-15,Male,Economics,Junior,2020-01-13,2.71,Inactive,Sialkot,Yes
+STU0703,Amna,Miller,amna.miller703@university.edu,+92-336-8482340,2005-04-22,Male,Statistics,Sophomore,2020-05-15,2.26,Active,Faisalabad,No
+STU0704,James,Javed,james.javed704@university.edu,+92-310-8795567,2004-01-11,Female,Economics,Sophomore,2022-10-11,2.63,Active,Karachi,No
+STU0705,Maria,Moore,maria.moore705@university.edu,+92-332-4569422,2000-10-24,Female,Finance,Freshman,2023-06-24,2.45,Active,Rawalpindi,Yes
+STU0706,Samina,Qureshi,samina.qureshi706@university.edu,+92-345-5688532,2002-06-08,Female,Information Technology,Sophomore,2020-05-09,3.58,Inactive,Rawalpindi,No
+STU0707,William,Sharma,william.sharma707@university.edu,+92-327-5125991,2005-02-14,Female,Chemistry,Junior,2023-11-20,3.27,Active,Hyderabad,No
+STU0708,Ayesha,Chaudhry,ayesha.chaudhry708@university.edu,+92-310-1160702,2005-04-01,Male,Management,Senior,2019-09-05,3.02,Inactive,Hyderabad,No
+STU0709,Naveed,Qureshi,naveed.qureshi709@university.edu,+92-344-1519213,2006-10-30,Female,Management,Freshman,2023-04-22,3.13,Active,Multan,No
+STU0710,Rizwan,Butt,rizwan.butt710@university.edu,+92-317-8762692,2006-08-12,Female,Statistics,Sophomore,2023-07-29,3.96,Active,Karachi,No
+STU0711,Ananya,Ahmed,ananya.ahmed711@university.edu,+92-332-4213032,2006-07-04,Male,Chemistry,Junior,2023-06-25,3.8,Graduated,Peshawar,No
+STU0712,Uzma,Kumar,uzma.kumar712@university.edu,+92-348-4507886,1998-05-31,Male,Chemistry,Sophomore,2022-06-06,3.76,Graduated,Multan,Yes
+STU0713,Ava,Hussain,ava.hussain713@university.edu,+92-322-3944885,2004-05-20,Male,Biology,Sophomore,2022-06-08,1.93,Graduated,Lahore,No
+STU0714,Saad,Davis,saad.davis714@university.edu,+92-327-4218734,2000-07-22,Male,Management,Junior,2022-08-07,3.32,Graduated,Rawalpindi,No
+STU0715,Ali,Verma,ali.verma715@university.edu,+92-330-8256954,2005-03-10,Female,Mechanical Engineering,Junior,2023-04-24,1.63,Active,Rawalpindi,No
+STU0716,Uzma,Kumar,uzma.kumar716@university.edu,+92-324-1787936,2003-10-20,Female,Statistics,Senior,2019-11-29,3.71,Inactive,Hyderabad,No
+STU0717,Ali,Mehta,ali.mehta717@university.edu,+92-311-4785409,2000-03-08,Female,Business Administration,Freshman,2020-02-15,3.7,Active,Peshawar,No
+STU0718,Noor,Abbasi,noor.abbasi718@university.edu,+92-340-8246900,1998-09-15,Male,Mechanical Engineering,Junior,2023-03-04,1.74,Active,Peshawar,Yes
+STU0719,Adeel,Javed,adeel.javed719@university.edu,+92-343-4971899,2001-10-27,Male,Finance,Senior,2019-12-21,3.55,Active,Hyderabad,Yes
+STU0720,Zainab,Hassan,zainab.hassan720@university.edu,+92-314-3139695,1998-05-17,Male,Economics,Senior,2021-06-03,3.73,Active,Quetta,No
+STU0721,Usman,Sheikh,usman.sheikh721@university.edu,+92-334-7739123,2005-08-07,Male,Computer Science,Senior,2022-10-20,1.63,Active,Sialkot,Yes
+STU0722,Madiha,Gupta,madiha.gupta722@university.edu,+92-349-2699161,2003-03-17,Female,Statistics,Freshman,2022-01-24,3.7,Active,Rawalpindi,No
+STU0723,Aroha,Raza,aroha.raza723@university.edu,+92-314-4248312,1999-03-19,Male,Electrical Engineering,Junior,2019-09-26,2.99,Active,Multan,No
+STU0724,Rohan,Taylor,rohan.taylor724@university.edu,+92-312-2014873,2002-12-27,Male,Mathematics,Junior,2021-01-10,1.84,Inactive,Multan,No
+STU0725,Samina,Wilson,samina.wilson725@university.edu,+92-329-6752912,2004-01-26,Female,Statistics,Junior,2020-06-25,1.87,Active,Rawalpindi,No
+STU0726,Fatima,Javed,fatima.javed726@university.edu,+92-313-8081010,2003-09-09,Female,Finance,Sophomore,2024-05-07,2.9,Active,Peshawar,Yes
+STU0727,Noor,Raza,noor.raza727@university.edu,+92-339-6555698,2005-06-28,Female,Psychology,Junior,2023-07-24,3.23,Active,Faisalabad,No
+STU0728,Omar,Reddy,omar.reddy728@university.edu,+92-310-4741740,2006-11-07,Male,Management,Senior,2019-11-26,2.74,Inactive,Peshawar,No
+STU0729,Adeel,Sharma,adeel.sharma729@university.edu,+92-310-7087061,2006-04-20,Male,Economics,Freshman,2020-10-25,2.5,Active,Karachi,Yes
+STU0730,Nadia,Sarwar,nadia.sarwar730@university.edu,+92-333-1736600,2002-12-09,Male,Physics,Sophomore,2023-03-16,2.96,Active,Quetta,No
+STU0731,Kamran,Nawaz,kamran.nawaz731@university.edu,+92-325-3995428,2006-01-23,Male,Mathematics,Freshman,2021-07-27,3.62,Active,Quetta,Yes
+STU0732,Ayesha,Chaudhry,ayesha.chaudhry732@university.edu,+92-331-4527197,2002-04-02,Female,Mechanical Engineering,Senior,2024-01-30,3.71,Active,Faisalabad,No
+STU0733,Arjun,Siddiqui,arjun.siddiqui733@university.edu,+92-314-2987988,2003-11-29,Male,Statistics,Sophomore,2023-02-28,3.7,Active,Peshawar,No
+STU0734,Vikram,Kumar,vikram.kumar734@university.edu,+92-325-1775026,2001-07-26,Male,Civil Engineering,Junior,2022-01-27,3.94,Active,Faisalabad,No
+STU0735,Fatima,Hussain,fatima.hussain735@university.edu,+92-341-4510423,1999-06-02,Male,Finance,Senior,2022-07-07,3.92,Graduated,Sialkot,Yes
+STU0736,Tariq,Brown,tariq.brown736@university.edu,+92-342-7279143,2002-05-09,Female,Statistics,Senior,2024-08-12,3.11,Active,Faisalabad,No
+STU0737,Rukhsana,Smith,rukhsana.smith737@university.edu,+92-335-1614121,2006-01-10,Male,Psychology,Sophomore,2022-04-28,2.17,Active,Hyderabad,No
+STU0738,Sadia,Ansari,sadia.ansari738@university.edu,+92-320-7276479,2001-06-07,Female,Economics,Freshman,2024-08-25,2.44,Active,Lahore,No
+STU0739,Waqas,Williams,waqas.williams739@university.edu,+92-342-6643418,2001-12-11,Female,Physics,Senior,2022-12-09,1.6,Active,Multan,No
+STU0740,Bushra,Johnson,bushra.johnson740@university.edu,+92-338-4922352,2001-07-22,Female,Chemistry,Freshman,2021-10-23,1.56,Active,Lahore,No
+STU0741,Olivia,Brown,olivia.brown741@university.edu,+92-327-4820869,2003-10-02,Male,Biology,Freshman,2023-04-11,1.7,Active,Faisalabad,Yes
+STU0742,Naveed,Raza,naveed.raza742@university.edu,+92-329-5604751,2001-09-29,Male,Physics,Sophomore,2023-06-14,2.32,Graduated,Rawalpindi,No
+STU0743,Ali,Abbasi,ali.abbasi743@university.edu,+92-335-7807497,2001-02-28,Male,Finance,Senior,2021-08-10,3.46,Graduated,Rawalpindi,No
+STU0744,Ava,Mehta,ava.mehta744@university.edu,+92-340-4921224,2000-07-21,Female,Physics,Senior,2023-09-21,3.37,Active,Lahore,No
+STU0745,Noah,Raza,noah.raza745@university.edu,+92-338-8549276,2002-10-23,Male,Statistics,Junior,2023-07-31,2.54,Active,Sialkot,No
+STU0746,Samina,Khan,samina.khan746@university.edu,+92-331-4783105,2003-08-10,Female,Statistics,Senior,2023-05-12,3.59,Graduated,Multan,No
+STU0747,Ahmed,Wilson,ahmed.wilson747@university.edu,+92-318-3578511,1998-04-06,Female,Civil Engineering,Senior,2024-01-26,1.58,Active,Peshawar,No
+STU0748,Usman,Jones,usman.jones748@university.edu,+92-346-8575505,2002-05-02,Female,Physics,Freshman,2022-04-30,1.77,Active,Lahore,No
+STU0749,Hassan,Moore,hassan.moore749@university.edu,+92-334-5761669,2003-06-25,Male,Computer Science,Sophomore,2020-09-17,2,Active,Rawalpindi,Yes
+STU0750,Madiha,Hassan,madiha.hassan750@university.edu,+92-336-7561657,2002-02-18,Male,Biology,Freshman,2019-09-23,1.93,Active,Rawalpindi,No
+STU0751,Adeel,Malik,adeel.malik751@university.edu,+92-323-6196863,2002-05-13,Female,Management,Senior,2024-07-08,2.02,Active,Sialkot,No
+STU0752,Aroha,Raza,aroha.raza752@university.edu,+92-322-1124877,2003-08-21,Male,Information Technology,Senior,2023-07-04,2.65,Active,Multan,No
+STU0753,Rukhsana,Sharma,rukhsana.sharma753@university.edu,+92-346-1655733,2004-05-20,Male,Management,Junior,2022-06-02,2.65,Graduated,Hyderabad,No
+STU0754,Vikram,Abbasi,vikram.abbasi754@university.edu,+92-321-7963429,2002-05-21,Male,Civil Engineering,Sophomore,2024-04-13,3.52,Inactive,Multan,No
+STU0755,Rizwan,Butt,rizwan.butt755@university.edu,+92-312-5021419,2005-11-01,Male,Civil Engineering,Junior,2020-03-14,2.48,Graduated,Rawalpindi,No
+STU0756,Arjun,Malik,arjun.malik756@university.edu,+92-341-7900102,2005-10-30,Male,Information Technology,Junior,2023-09-19,3.76,Active,Lahore,No
+STU0757,Junaid,Agarwal,junaid.agarwal757@university.edu,+92-339-1448251,1999-11-07,Male,Chemistry,Senior,2020-10-29,2.77,Active,Faisalabad,No
+STU0758,Noah,Raza,noah.raza758@university.edu,+92-318-6488001,2002-06-13,Female,Computer Science,Senior,2019-09-22,2.13,Active,Lahore,Yes
+STU0759,Iqra,Javed,iqra.javed759@university.edu,+92-327-3707281,2006-01-01,Male,Psychology,Freshman,2020-06-14,2.68,Inactive,Lahore,No
+STU0760,Faisal,Akhtar,faisal.akhtar760@university.edu,+92-310-5584412,2003-12-30,Male,Information Technology,Senior,2021-11-09,1.92,Active,Islamabad,No
+STU0761,Pooja,Ali,pooja.ali761@university.edu,+92-313-9772377,2005-07-27,Male,Biology,Senior,2020-11-16,2.61,Graduated,Quetta,No
+STU0762,Fatima,Moore,fatima.moore762@university.edu,+92-322-5189267,1998-01-20,Female,Computer Science,Sophomore,2023-12-30,2.44,Active,Lahore,Yes
+STU0763,Junaid,Ahmed,junaid.ahmed763@university.edu,+92-314-4700514,1998-03-01,Male,Business Administration,Sophomore,2024-04-07,1.98,Graduated,Islamabad,Yes
+STU0764,Junaid,Brown,junaid.brown764@university.edu,+92-322-4474885,1999-03-18,Female,Finance,Senior,2021-07-01,2.31,Active,Peshawar,No
+STU0765,Omar,Singh,omar.singh765@university.edu,+92-330-1201014,2001-08-17,Female,Mathematics,Sophomore,2019-10-01,2.51,Active,Peshawar,Yes
+STU0766,Arjun,Hussain,arjun.hussain766@university.edu,+92-323-7897060,2005-04-16,Female,Civil Engineering,Senior,2021-09-25,1.61,Active,Rawalpindi,No
+STU0767,Saad,Sheikh,saad.sheikh767@university.edu,+92-318-6570816,2004-09-23,Male,Business Administration,Junior,2023-03-16,3.24,Graduated,Hyderabad,Yes
+STU0768,Noor,Ahmed,noor.ahmed768@university.edu,+92-342-4899452,2004-10-28,Male,Management,Sophomore,2022-12-12,2.62,Active,Sialkot,Yes
+STU0769,Samina,Javed,samina.javed769@university.edu,+92-315-2005341,2006-04-11,Male,Economics,Junior,2023-11-29,2.11,Active,Quetta,No
+STU0770,Nadia,Gupta,nadia.gupta770@university.edu,+92-348-8444490,2000-04-17,Female,Mechanical Engineering,Sophomore,2019-11-17,2.1,Active,Faisalabad,Yes
+STU0771,Rukhsana,Joshi,rukhsana.joshi771@university.edu,+92-324-6557792,2005-04-08,Female,Finance,Sophomore,2021-04-13,3.38,Active,Rawalpindi,Yes
+STU0772,Mason,Javed,mason.javed772@university.edu,+92-348-7400271,2006-12-27,Female,Mechanical Engineering,Sophomore,2023-07-27,3.3,Active,Karachi,Yes
+STU0773,Ava,Johnson,ava.johnson773@university.edu,+92-319-4426243,1998-10-14,Male,Physics,Freshman,2019-12-16,3.09,Active,Sialkot,No
+STU0774,Amna,Brown,amna.brown774@university.edu,+92-320-4314108,1998-11-17,Male,Economics,Senior,2023-09-24,2.67,Active,Sialkot,No
+STU0775,Samina,Sarwar,samina.sarwar775@university.edu,+92-340-2342445,2004-06-19,Female,Psychology,Senior,2023-03-25,2,Active,Islamabad,No
+STU0776,Waqas,Verma,waqas.verma776@university.edu,+92-319-9086630,2003-09-01,Male,Civil Engineering,Senior,2023-10-15,2.58,Active,Lahore,No
+STU0777,Zubair,Jones,zubair.jones777@university.edu,+92-334-8778776,1999-09-18,Female,Biology,Senior,2023-09-28,1.94,Active,Multan,No
+STU0778,Usman,Sharma,usman.sharma778@university.edu,+92-322-1070138,1999-07-14,Male,Information Technology,Junior,2022-04-19,1.99,Active,Multan,No
+STU0779,Sadia,Kumar,sadia.kumar779@university.edu,+92-347-2195114,2002-04-23,Female,Psychology,Freshman,2021-05-23,3.1,Active,Multan,No
+STU0780,Imran,Verma,imran.verma780@university.edu,+92-342-9197714,2000-11-11,Female,Statistics,Freshman,2023-11-18,3.31,Graduated,Multan,No
+STU0781,Ananya,Javed,ananya.javed781@university.edu,+92-333-1474058,2000-09-19,Male,Psychology,Junior,2019-11-10,3.8,Inactive,Hyderabad,No
+STU0782,Saad,Javed,saad.javed782@university.edu,+92-310-2958415,2004-10-02,Male,Civil Engineering,Senior,2023-05-20,3.6,Active,Sialkot,Yes
+STU0783,Rukhsana,Raza,rukhsana.raza783@university.edu,+92-329-9399459,2002-09-29,Female,Mathematics,Junior,2024-04-26,2.57,Graduated,Multan,Yes
+STU0784,Omar,Davis,omar.davis784@university.edu,+92-327-4515255,2006-09-17,Female,Statistics,Junior,2021-08-06,3.54,Active,Islamabad,No
+STU0785,Ali,Sheikh,ali.sheikh785@university.edu,+92-336-5837546,1998-10-14,Female,Statistics,Sophomore,2023-07-28,2.54,Active,Faisalabad,No
+STU0786,Pooja,Chaudhry,pooja.chaudhry786@university.edu,+92-317-8560833,2000-03-22,Male,Psychology,Sophomore,2020-09-07,2.76,Active,Karachi,No
+STU0787,Emma,Raza,emma.raza787@university.edu,+92-349-2831995,2000-11-28,Male,Management,Freshman,2024-07-21,2.52,Active,Lahore,No
+STU0788,Sana,Hussain,sana.hussain788@university.edu,+92-340-9140210,1998-09-21,Male,Business Administration,Freshman,2019-10-31,2.96,Active,Quetta,Yes
+STU0789,Arjun,Wilson,arjun.wilson789@university.edu,+92-310-7302626,2006-11-07,Female,Computer Science,Senior,2020-03-17,2.03,Active,Faisalabad,No
+STU0790,Noor,Kumar,noor.kumar790@university.edu,+92-325-7060108,2005-08-24,Female,Management,Senior,2021-08-03,4,Inactive,Karachi,No
+STU0791,Ava,Sharma,ava.sharma791@university.edu,+92-335-3329735,1999-02-15,Male,Computer Science,Freshman,2022-03-24,3.68,Inactive,Quetta,No
+STU0792,Bushra,Agarwal,bushra.agarwal792@university.edu,+92-342-7931114,2004-12-07,Male,Mechanical Engineering,Freshman,2023-05-12,3.67,Graduated,Faisalabad,Yes
+STU0793,Rahul,Kumar,rahul.kumar793@university.edu,+92-338-4918463,1998-07-07,Female,Statistics,Senior,2023-10-16,2.31,Graduated,Sialkot,Yes
+STU0794,Asim,Verma,asim.verma794@university.edu,+92-316-7456854,2003-05-05,Female,Mechanical Engineering,Sophomore,2024-06-21,3.25,Graduated,Islamabad,Yes
+STU0795,Bilal,Johnson,bilal.johnson795@university.edu,+92-345-8831655,2006-12-08,Male,Electrical Engineering,Senior,2021-05-10,3.58,Active,Hyderabad,No
+STU0796,Amna,Ansari,amna.ansari796@university.edu,+92-316-8296300,1999-11-30,Male,Statistics,Sophomore,2023-05-14,3.25,Active,Multan,No
+STU0797,Kamran,Nawaz,kamran.nawaz797@university.edu,+92-318-9968148,2005-06-20,Female,Psychology,Freshman,2023-06-05,1.81,Graduated,Faisalabad,No
+STU0798,Isabella,Davis,isabella.davis798@university.edu,+92-331-7325183,2006-08-05,Female,Management,Senior,2023-01-13,1.66,Active,Peshawar,No
+STU0799,Sana,Sarwar,sana.sarwar799@university.edu,+92-347-4156740,1998-12-26,Male,Electrical Engineering,Junior,2020-03-01,2.35,Active,Faisalabad,No
+STU0800,Jawad,Khan,jawad.khan800@university.edu,+92-334-8108481,2001-06-27,Female,Computer Science,Junior,2022-12-22,2.84,Graduated,Islamabad,No
+STU0801,Omar,Mehta,omar.mehta801@university.edu,+92-319-5979872,1998-02-07,Male,Biology,Senior,2024-06-11,2.65,Graduated,Hyderabad,No
+STU0802,Zubair,Sarwar,zubair.sarwar802@university.edu,+92-312-6371047,1999-08-21,Female,Information Technology,Freshman,2023-05-25,3.62,Active,Sialkot,No
+STU0803,Rahul,Ansari,rahul.ansari803@university.edu,+92-313-6589238,2003-07-21,Male,Chemistry,Sophomore,2023-08-13,3.92,Graduated,Peshawar,Yes
+STU0804,Isabella,Butt,isabella.butt804@university.edu,+92-320-1361814,2003-06-20,Female,Information Technology,Junior,2021-11-11,2.25,Active,Hyderabad,No
+STU0805,Ravi,Mehta,ravi.mehta805@university.edu,+92-328-4273103,2002-05-21,Female,Electrical Engineering,Freshman,2022-08-17,3.32,Active,Faisalabad,Yes
+STU0806,Noah,Abbasi,noah.abbasi806@university.edu,+92-338-9094028,2003-02-18,Female,Mechanical Engineering,Sophomore,2020-08-01,2.94,Active,Peshawar,No
+STU0807,Ananya,Khan,ananya.khan807@university.edu,+92-319-7317557,2002-01-23,Female,Information Technology,Sophomore,2024-06-19,2.94,Active,Lahore,No
+STU0808,Adeel,Butt,adeel.butt808@university.edu,+92-347-8278315,1998-08-03,Male,Electrical Engineering,Senior,2022-07-22,3.13,Active,Karachi,Yes
+STU0809,Amna,Mehta,amna.mehta809@university.edu,+92-321-7297691,2003-06-25,Male,Chemistry,Senior,2023-07-10,2.99,Graduated,Multan,No
+STU0810,Rahul,Agarwal,rahul.agarwal810@university.edu,+92-317-9207723,2002-02-13,Male,Computer Science,Freshman,2020-05-03,1.79,Inactive,Sialkot,No
+STU0811,Maria,Sheikh,maria.sheikh811@university.edu,+92-337-6005706,2006-11-28,Male,Civil Engineering,Freshman,2020-09-05,2.46,Active,Lahore,No
+STU0812,Sadia,Ahmed,sadia.ahmed812@university.edu,+92-343-9196731,2002-06-01,Male,Biology,Freshman,2024-04-01,2.84,Active,Lahore,No
+STU0813,Ava,Moore,ava.moore813@university.edu,+92-330-3064357,2005-10-18,Male,Mathematics,Sophomore,2019-09-11,2.89,Inactive,Peshawar,No
+STU0814,Zainab,Miller,zainab.miller814@university.edu,+92-317-9491759,2000-11-17,Female,Finance,Junior,2023-11-21,1.59,Inactive,Islamabad,No
+STU0815,Arjun,Khan,arjun.khan815@university.edu,+92-343-5922381,2000-10-14,Female,Chemistry,Sophomore,2019-12-04,3.87,Inactive,Hyderabad,No
+STU0816,Rukhsana,Singh,rukhsana.singh816@university.edu,+92-316-1750538,2004-10-18,Male,Biology,Freshman,2022-07-12,2.02,Active,Islamabad,No
+STU0817,Noah,Ansari,noah.ansari817@university.edu,+92-332-5653927,1999-07-04,Male,Civil Engineering,Senior,2022-10-05,2.04,Active,Rawalpindi,No
+STU0818,Saad,Gupta,saad.gupta818@university.edu,+92-315-5264422,2005-04-15,Female,Management,Sophomore,2020-07-31,2.5,Inactive,Peshawar,Yes
+STU0819,Rahul,Hussain,rahul.hussain819@university.edu,+92-333-9580328,2005-02-06,Male,Information Technology,Senior,2023-04-15,1.98,Active,Faisalabad,No
+STU0820,Rizwan,Ahmed,rizwan.ahmed820@university.edu,+92-344-2845328,2004-10-08,Female,Physics,Freshman,2020-02-06,2.18,Active,Lahore,No
+STU0821,Mason,Sharma,mason.sharma821@university.edu,+92-324-5591031,2006-09-22,Male,Chemistry,Freshman,2020-06-26,3.67,Active,Peshawar,No
+STU0822,Omar,Akhtar,omar.akhtar822@university.edu,+92-347-9214437,1999-12-21,Male,Biology,Junior,2023-10-01,3.69,Graduated,Sialkot,No
+STU0823,Iqra,Hussain,iqra.hussain823@university.edu,+92-334-4031181,2004-10-24,Female,Electrical Engineering,Senior,2019-12-08,1.93,Active,Sialkot,No
+STU0824,Saad,Khan,saad.khan824@university.edu,+92-318-3393607,2005-09-13,Female,Biology,Junior,2023-08-31,1.89,Active,Faisalabad,No
+STU0825,Sneha,Moore,sneha.moore825@university.edu,+92-332-8862907,2002-09-10,Female,Information Technology,Junior,2022-03-26,1.96,Active,Rawalpindi,No
+STU0826,Samina,Qureshi,samina.qureshi826@university.edu,+92-315-2333367,2001-06-05,Male,Economics,Sophomore,2023-12-27,2.28,Active,Islamabad,Yes
+STU0827,Zainab,Sarwar,zainab.sarwar827@university.edu,+92-310-8113264,2004-03-19,Male,Management,Senior,2022-06-06,3.52,Active,Rawalpindi,Yes
+STU0828,Sadia,Khan,sadia.khan828@university.edu,+92-337-9964482,2004-11-29,Female,Physics,Sophomore,2024-04-29,3.36,Graduated,Rawalpindi,Yes
+STU0829,Zubair,Agarwal,zubair.agarwal829@university.edu,+92-324-3932895,1999-11-22,Male,Mechanical Engineering,Junior,2024-08-11,3.41,Active,Rawalpindi,No
+STU0830,Fatima,Verma,fatima.verma830@university.edu,+92-317-6670004,2003-07-23,Male,Economics,Freshman,2020-08-15,2.43,Active,Quetta,No
+STU0831,Faisal,Nawaz,faisal.nawaz831@university.edu,+92-335-4648426,2000-05-22,Female,Computer Science,Freshman,2023-10-21,3.08,Active,Sialkot,No
+STU0832,Fatima,Singh,fatima.singh832@university.edu,+92-332-2797914,1998-01-25,Male,Civil Engineering,Junior,2022-03-31,2.32,Graduated,Islamabad,No
+STU0833,Asim,Khan,asim.khan833@university.edu,+92-343-9628834,1999-02-20,Male,Economics,Senior,2022-06-04,1.99,Active,Hyderabad,Yes
+STU0834,Nadia,Nawaz,nadia.nawaz834@university.edu,+92-333-8186377,2000-07-15,Male,Psychology,Junior,2021-11-18,2.44,Active,Hyderabad,No
+STU0835,Tariq,Chaudhry,tariq.chaudhry835@university.edu,+92-322-2856661,2001-12-19,Male,Information Technology,Junior,2022-02-05,1.51,Active,Islamabad,No
+STU0836,Junaid,Sharma,junaid.sharma836@university.edu,+92-340-5459377,1998-05-10,Male,Mathematics,Senior,2023-05-27,2,Active,Rawalpindi,No
+STU0837,Emma,Chaudhry,emma.chaudhry837@university.edu,+92-335-9419789,2001-08-23,Female,Statistics,Sophomore,2023-12-14,3.45,Active,Lahore,Yes
+STU0838,Bilal,Mirza,bilal.mirza838@university.edu,+92-325-1873083,2001-11-10,Female,Biology,Senior,2019-09-28,3.42,Inactive,Karachi,No
+STU0839,Adeel,Sarwar,adeel.sarwar839@university.edu,+92-325-3558453,2001-03-01,Male,Psychology,Sophomore,2020-02-17,3.4,Active,Lahore,No
+STU0840,Vikram,Javed,vikram.javed840@university.edu,+92-316-9427765,2005-06-22,Male,Finance,Sophomore,2022-01-26,2,Inactive,Islamabad,No
+STU0841,Sana,Chaudhry,sana.chaudhry841@university.edu,+92-319-8152177,2002-07-02,Male,Computer Science,Sophomore,2021-03-14,3.98,Active,Karachi,No
+STU0842,Junaid,Williams,junaid.williams842@university.edu,+92-324-6640128,2001-06-09,Female,Information Technology,Senior,2023-03-21,3.95,Active,Rawalpindi,No
+STU0843,Priya,Hassan,priya.hassan843@university.edu,+92-332-8014121,2001-05-31,Male,Electrical Engineering,Junior,2021-03-05,2.41,Active,Islamabad,Yes
+STU0844,Ali,Hassan,ali.hassan844@university.edu,+92-340-5700293,2005-05-29,Male,Information Technology,Senior,2021-06-20,2.03,Active,Quetta,No
+STU0845,Bushra,Sharma,bushra.sharma845@university.edu,+92-345-3186206,2001-05-31,Female,Electrical Engineering,Junior,2020-03-17,3.17,Graduated,Faisalabad,No
+STU0846,Amna,Hussain,amna.hussain846@university.edu,+92-316-3189181,2000-05-10,Male,Civil Engineering,Freshman,2021-10-26,1.72,Inactive,Peshawar,No
+STU0847,Pooja,Agarwal,pooja.agarwal847@university.edu,+92-329-8955730,1999-02-09,Male,Electrical Engineering,Sophomore,2022-09-24,3.05,Active,Islamabad,No
+STU0848,Junaid,Miller,junaid.miller848@university.edu,+92-345-6827390,2005-12-24,Female,Chemistry,Senior,2024-08-30,3.69,Graduated,Lahore,No
+STU0849,Usman,Smith,usman.smith849@university.edu,+92-320-5599450,2002-09-13,Male,Biology,Junior,2022-06-28,3.48,Active,Sialkot,Yes
+STU0850,James,Raza,james.raza850@university.edu,+92-344-9614893,2006-04-22,Male,Finance,Sophomore,2021-11-23,2.74,Active,Rawalpindi,No
+STU0851,Iqra,Gupta,iqra.gupta851@university.edu,+92-310-3684405,2002-06-30,Male,Civil Engineering,Freshman,2021-03-10,2.02,Inactive,Hyderabad,No
+STU0852,Samina,Baig,samina.baig852@university.edu,+92-320-4756912,2001-04-28,Male,Information Technology,Sophomore,2021-03-03,2.88,Active,Karachi,No
+STU0853,William,Hussain,william.hussain853@university.edu,+92-325-4522752,1999-06-29,Male,Chemistry,Freshman,2024-07-24,3.48,Graduated,Faisalabad,No
+STU0854,Ahmed,Qureshi,ahmed.qureshi854@university.edu,+92-318-7850856,2005-11-29,Female,Management,Junior,2022-09-29,2.16,Active,Karachi,No
+STU0855,Kamran,Hussain,kamran.hussain855@university.edu,+92-347-2785812,1999-12-25,Female,Chemistry,Junior,2019-10-03,2.84,Graduated,Sialkot,No
+STU0856,Liam,Agarwal,liam.agarwal856@university.edu,+92-335-3611230,2000-06-22,Female,Business Administration,Sophomore,2021-03-04,2.01,Graduated,Multan,No
+STU0857,Nadia,Smith,nadia.smith857@university.edu,+92-321-4168543,1999-01-19,Female,Psychology,Sophomore,2020-09-06,2.65,Graduated,Quetta,Yes
+STU0858,Samina,Siddiqui,samina.siddiqui858@university.edu,+92-322-2165246,1999-12-29,Male,Finance,Freshman,2021-11-16,3.22,Active,Peshawar,No
+STU0859,Mason,Mehta,mason.mehta859@university.edu,+92-310-2673190,1999-02-15,Female,Information Technology,Senior,2022-08-14,1.84,Active,Lahore,Yes
+STU0860,Ravi,Ali,ravi.ali860@university.edu,+92-319-1226440,1999-06-26,Male,Physics,Freshman,2023-12-26,1.71,Inactive,Faisalabad,Yes
+STU0861,Imran,Chaudhry,imran.chaudhry861@university.edu,+92-320-6157064,2003-05-22,Female,Statistics,Senior,2022-10-27,3.73,Active,Peshawar,Yes
+STU0862,Naveed,Hussain,naveed.hussain862@university.edu,+92-312-2724954,2005-01-14,Female,Biology,Freshman,2020-05-10,1.55,Inactive,Multan,No
+STU0863,Ali,Baig,ali.baig863@university.edu,+92-332-5812480,1998-04-09,Male,Physics,Senior,2022-01-22,2.46,Graduated,Lahore,No
+STU0864,Tariq,Akhtar,tariq.akhtar864@university.edu,+92-349-6598972,2000-07-08,Male,Electrical Engineering,Junior,2021-03-31,2.39,Active,Karachi,No
+STU0865,Hira,Verma,hira.verma865@university.edu,+92-337-3520273,2003-12-13,Female,Business Administration,Junior,2023-01-11,1.95,Active,Lahore,No
+STU0866,Mason,Johnson,mason.johnson866@university.edu,+92-314-1036553,2005-06-03,Male,Business Administration,Sophomore,2021-02-25,3.53,Active,Islamabad,No
+STU0867,Waqas,Smith,waqas.smith867@university.edu,+92-327-3427123,1998-10-03,Male,Electrical Engineering,Junior,2022-11-27,2.57,Active,Islamabad,No
+STU0868,Asim,Patel,asim.patel868@university.edu,+92-336-6594616,2003-07-18,Male,Economics,Sophomore,2022-05-13,3.23,Active,Multan,No
+STU0869,Naveed,Jones,naveed.jones869@university.edu,+92-334-2402872,2003-07-11,Female,Biology,Sophomore,2022-09-03,3.55,Graduated,Lahore,No
+STU0870,Bushra,Khan,bushra.khan870@university.edu,+92-340-3241313,2000-04-12,Male,Finance,Freshman,2019-10-06,2.41,Active,Faisalabad,No
+STU0871,Faisal,Reddy,faisal.reddy871@university.edu,+92-336-5068431,1999-08-14,Male,Finance,Sophomore,2024-06-13,2.88,Active,Islamabad,Yes
+STU0872,Vikram,Mirza,vikram.mirza872@university.edu,+92-337-7235826,2002-03-27,Male,Information Technology,Freshman,2019-10-24,3.24,Graduated,Sialkot,Yes
+STU0873,Adeel,Moore,adeel.moore873@university.edu,+92-315-5111186,1999-10-10,Male,Computer Science,Freshman,2020-06-27,2.41,Inactive,Multan,No
+STU0874,Ravi,Butt,ravi.butt874@university.edu,+92-329-8888386,2003-04-09,Female,Information Technology,Junior,2020-06-13,3.37,Active,Karachi,No
+STU0875,Sana,Mirza,sana.mirza875@university.edu,+92-321-9443896,1998-09-03,Male,Management,Freshman,2023-04-08,1.58,Active,Multan,No
+STU0876,Iqra,Nawaz,iqra.nawaz876@university.edu,+92-337-3630678,2004-06-01,Female,Biology,Freshman,2021-05-19,3.27,Inactive,Multan,No
+STU0877,Ananya,Ansari,ananya.ansari877@university.edu,+92-321-2295356,2002-06-29,Female,Civil Engineering,Senior,2019-12-24,2.05,Active,Multan,No
+STU0878,Tariq,Hassan,tariq.hassan878@university.edu,+92-316-2751542,2002-03-02,Male,Mechanical Engineering,Junior,2022-01-16,1.99,Inactive,Faisalabad,Yes
+STU0879,Amna,Sarwar,amna.sarwar879@university.edu,+92-348-1184163,1999-10-29,Female,Biology,Sophomore,2020-04-06,1.66,Inactive,Peshawar,Yes
+STU0880,Amna,Hussain,amna.hussain880@university.edu,+92-340-1766393,1998-12-15,Male,Civil Engineering,Junior,2022-10-31,1.61,Active,Quetta,Yes
+STU0881,Asim,Sarwar,asim.sarwar881@university.edu,+92-335-6969959,2002-06-19,Male,Biology,Freshman,2020-10-04,2.29,Active,Multan,Yes
+STU0882,Shahid,Mirza,shahid.mirza882@university.edu,+92-347-1627606,1998-04-08,Female,Civil Engineering,Sophomore,2024-02-17,2.46,Active,Hyderabad,Yes
+STU0883,William,Qureshi,william.qureshi883@university.edu,+92-319-3701920,2006-01-21,Female,Physics,Senior,2024-08-16,2.04,Active,Faisalabad,No
+STU0884,Bushra,Taylor,bushra.taylor884@university.edu,+92-334-5011610,2002-10-31,Male,Computer Science,Freshman,2024-08-29,3.28,Active,Sialkot,No
+STU0885,Omar,Khan,omar.khan885@university.edu,+92-315-9370358,1999-08-08,Male,Statistics,Senior,2024-07-18,2.27,Active,Islamabad,No
+STU0886,Tariq,Malik,tariq.malik886@university.edu,+92-314-4006246,2001-02-21,Female,Civil Engineering,Junior,2021-09-14,2.38,Active,Quetta,No
+STU0887,Priya,Chaudhry,priya.chaudhry887@university.edu,+92-328-7726643,1999-05-23,Female,Civil Engineering,Sophomore,2022-05-27,1.6,Active,Faisalabad,No
+STU0888,Bushra,Qureshi,bushra.qureshi888@university.edu,+92-312-1957285,2005-08-26,Male,Economics,Freshman,2022-07-03,2.63,Active,Lahore,No
+STU0889,Rizwan,Siddiqui,rizwan.siddiqui889@university.edu,+92-334-8755747,2004-05-24,Male,Economics,Junior,2024-06-14,1.68,Active,Hyderabad,No
+STU0890,Omar,Qureshi,omar.qureshi890@university.edu,+92-335-8266453,2000-01-09,Male,Information Technology,Senior,2020-04-09,3.79,Active,Lahore,No
+STU0891,Noor,Moore,noor.moore891@university.edu,+92-317-5670358,2003-06-15,Female,Physics,Freshman,2023-08-09,3.35,Inactive,Islamabad,No
+STU0892,Nadia,Ansari,nadia.ansari892@university.edu,+92-334-2046902,2001-08-04,Female,Civil Engineering,Senior,2019-11-04,3.97,Active,Peshawar,Yes
+STU0893,Rabia,Ahmed,rabia.ahmed893@university.edu,+92-321-2402429,2006-07-05,Male,Mechanical Engineering,Freshman,2022-01-14,2.17,Active,Multan,Yes
+STU0894,Samina,Agarwal,samina.agarwal894@university.edu,+92-326-4088321,2002-09-16,Male,Biology,Freshman,2020-11-12,3.17,Active,Faisalabad,No
+STU0895,Tariq,Raza,tariq.raza895@university.edu,+92-320-8328019,2001-12-01,Female,Economics,Senior,2022-05-14,2.69,Active,Rawalpindi,No
+STU0896,Usman,Wilson,usman.wilson896@university.edu,+92-330-1238014,2004-11-30,Male,Mathematics,Senior,2021-06-25,3.16,Active,Hyderabad,No
+STU0897,Sana,Joshi,sana.joshi897@university.edu,+92-338-3109184,2000-12-12,Female,Biology,Freshman,2023-09-19,1.51,Active,Peshawar,No
+STU0898,Junaid,Jones,junaid.jones898@university.edu,+92-332-4519240,2006-09-07,Male,Mathematics,Freshman,2023-01-13,2.44,Active,Faisalabad,Yes
+STU0899,Samina,Abbasi,samina.abbasi899@university.edu,+92-341-8650368,2003-08-19,Female,Finance,Senior,2024-07-13,1.81,Active,Faisalabad,No
+STU0900,Rukhsana,Sharma,rukhsana.sharma900@university.edu,+92-333-3967808,1999-04-10,Male,Management,Senior,2020-08-26,2.65,Active,Quetta,No
+STU0901,Rahul,Sarwar,rahul.sarwar901@university.edu,+92-315-2741677,2005-11-15,Male,Civil Engineering,Freshman,2024-06-21,1.75,Inactive,Multan,Yes
+STU0902,Uzma,Taylor,uzma.taylor902@university.edu,+92-347-1547533,2004-02-10,Female,Electrical Engineering,Senior,2023-03-21,2.61,Active,Peshawar,No
+STU0903,Iqra,Gupta,iqra.gupta903@university.edu,+92-317-6882321,1999-04-14,Female,Physics,Senior,2024-06-19,2.67,Graduated,Multan,Yes
+STU0904,Bushra,Baig,bushra.baig904@university.edu,+92-326-6157260,2003-09-10,Female,Chemistry,Sophomore,2021-03-02,3.7,Active,Multan,Yes
+STU0905,Ali,Ahmed,ali.ahmed905@university.edu,+92-343-6326278,1999-09-21,Female,Statistics,Sophomore,2021-10-06,3.6,Inactive,Multan,No
+STU0906,Iqra,Mehta,iqra.mehta906@university.edu,+92-313-8199144,2000-02-29,Male,Civil Engineering,Senior,2023-04-12,2.48,Graduated,Islamabad,No
+STU0907,Sophia,Patel,sophia.patel907@university.edu,+92-318-9460029,2003-10-20,Male,Mathematics,Senior,2022-02-12,2.08,Graduated,Quetta,No
+STU0908,Ahmed,Ansari,ahmed.ansari908@university.edu,+92-347-3567729,1999-01-17,Male,Electrical Engineering,Freshman,2019-10-23,2.59,Inactive,Multan,Yes
+STU0909,Ananya,Chaudhry,ananya.chaudhry909@university.edu,+92-321-5021865,2003-02-02,Male,Mechanical Engineering,Junior,2023-03-17,3.44,Active,Rawalpindi,No
+STU0910,Rohan,Gupta,rohan.gupta910@university.edu,+92-315-3412052,2006-08-22,Male,Chemistry,Freshman,2023-05-13,1.63,Active,Hyderabad,Yes
+STU0911,Omar,Mirza,omar.mirza911@university.edu,+92-341-7063240,2001-03-02,Male,Chemistry,Senior,2020-09-04,1.73,Active,Hyderabad,Yes
+STU0912,Junaid,Malik,junaid.malik912@university.edu,+92-336-7295723,2003-06-16,Female,Mechanical Engineering,Senior,2020-02-04,2.03,Active,Islamabad,No
+STU0913,Ali,Butt,ali.butt913@university.edu,+92-312-2966409,2005-05-25,Female,Civil Engineering,Junior,2023-03-16,3.02,Active,Sialkot,Yes
+STU0914,Tariq,Williams,tariq.williams914@university.edu,+92-311-9991819,2006-04-26,Male,Chemistry,Sophomore,2020-05-07,1.98,Active,Faisalabad,Yes
+STU0915,Sophia,Ansari,sophia.ansari915@university.edu,+92-318-5489424,1998-05-01,Female,Business Administration,Senior,2020-06-10,2.05,Active,Lahore,No
+STU0916,Pooja,Miller,pooja.miller916@university.edu,+92-341-8315906,2005-04-24,Female,Chemistry,Sophomore,2022-04-14,3.36,Active,Islamabad,No
+STU0917,Sneha,Hussain,sneha.hussain917@university.edu,+92-347-6227531,2002-05-29,Male,Electrical Engineering,Sophomore,2022-12-09,3.48,Graduated,Hyderabad,No
+STU0918,William,Agarwal,william.agarwal918@university.edu,+92-330-2804542,2002-10-02,Female,Civil Engineering,Senior,2023-11-09,2.18,Active,Sialkot,No
+STU0919,Bushra,Malik,bushra.malik919@university.edu,+92-342-5245703,2003-01-15,Female,Mathematics,Junior,2024-08-26,1.58,Inactive,Rawalpindi,No
+STU0920,Sadia,Ahmed,sadia.ahmed920@university.edu,+92-321-7001957,1999-04-15,Male,Mathematics,Freshman,2024-03-14,2.31,Active,Faisalabad,No
+STU0921,Nadia,Patel,nadia.patel921@university.edu,+92-331-4586506,1999-05-16,Female,Computer Science,Junior,2021-06-14,3.22,Active,Rawalpindi,Yes
+STU0922,Rizwan,Sarwar,rizwan.sarwar922@university.edu,+92-345-5664879,2004-09-30,Male,Physics,Senior,2022-08-15,2.04,Graduated,Multan,No
+STU0923,Liam,Patel,liam.patel923@university.edu,+92-341-1785036,2000-03-22,Female,Physics,Senior,2019-12-11,3.51,Active,Lahore,No
+STU0924,Tariq,Moore,tariq.moore924@university.edu,+92-311-5782125,2001-08-31,Male,Civil Engineering,Freshman,2021-10-24,2.09,Active,Quetta,No
+STU0925,Olivia,Mehta,olivia.mehta925@university.edu,+92-312-6660462,1998-06-01,Male,Management,Freshman,2022-08-28,3.8,Active,Lahore,No
+STU0926,Rohan,Abbasi,rohan.abbasi926@university.edu,+92-315-6254198,2001-01-30,Female,Business Administration,Freshman,2023-11-22,2.36,Active,Quetta,No
+STU0927,Uzma,Akhtar,uzma.akhtar927@university.edu,+92-313-1174416,2002-03-12,Male,Civil Engineering,Freshman,2020-03-29,1.57,Active,Multan,No
+STU0928,Tariq,Qureshi,tariq.qureshi928@university.edu,+92-344-1082902,2000-02-22,Male,Information Technology,Junior,2024-03-21,2.42,Active,Lahore,Yes
+STU0929,Samina,Malik,samina.malik929@university.edu,+92-334-5528372,2000-12-16,Male,Business Administration,Sophomore,2023-07-10,3.03,Inactive,Hyderabad,Yes
+STU0930,Bilal,Patel,bilal.patel930@university.edu,+92-336-8495720,1999-08-30,Male,Statistics,Sophomore,2022-12-10,3.72,Inactive,Hyderabad,No
+STU0931,Maria,Patel,maria.patel931@university.edu,+92-326-5969984,2006-08-31,Male,Information Technology,Junior,2022-05-16,2.06,Inactive,Peshawar,No
+STU0932,Vikram,Malik,vikram.malik932@university.edu,+92-323-8854260,1998-11-04,Female,Psychology,Sophomore,2020-01-02,2.03,Active,Lahore,No
+STU0933,Rabia,Wilson,rabia.wilson933@university.edu,+92-329-8617224,2006-07-17,Male,Biology,Freshman,2022-07-19,3.65,Active,Peshawar,No
+STU0934,Rizwan,Agarwal,rizwan.agarwal934@university.edu,+92-322-2151576,2004-12-16,Female,Biology,Senior,2020-10-20,3.45,Active,Quetta,Yes
+STU0935,Nadia,Reddy,nadia.reddy935@university.edu,+92-339-4137838,1999-03-15,Female,Information Technology,Freshman,2020-04-13,2.1,Active,Rawalpindi,No
+STU0936,Asim,Nawaz,asim.nawaz936@university.edu,+92-337-4557877,1999-04-30,Male,Management,Senior,2022-10-02,1.71,Inactive,Multan,No
+STU0937,Fatima,Agarwal,fatima.agarwal937@university.edu,+92-334-8089856,2001-01-21,Male,Business Administration,Junior,2020-03-19,1.62,Active,Multan,No
+STU0938,Zubair,Hussain,zubair.hussain938@university.edu,+92-316-1836704,2003-12-10,Male,Civil Engineering,Freshman,2022-06-07,2.8,Active,Lahore,Yes
+STU0939,Sophia,Ali,sophia.ali939@university.edu,+92-316-5621443,2004-06-14,Male,Chemistry,Senior,2021-01-01,1.66,Active,Multan,Yes
+STU0940,Kamran,Hussain,kamran.hussain940@university.edu,+92-332-5831713,2003-07-22,Female,Physics,Freshman,2020-08-16,3.46,Active,Islamabad,No
+STU0941,Ananya,Abbasi,ananya.abbasi941@university.edu,+92-314-3795846,2005-09-18,Male,Physics,Junior,2020-08-14,2.29,Active,Islamabad,Yes
+STU0942,Arjun,Smith,arjun.smith942@university.edu,+92-326-2291460,2002-10-19,Male,Business Administration,Freshman,2019-10-13,1.94,Inactive,Faisalabad,No
+STU0943,Aroha,Khan,aroha.khan943@university.edu,+92-312-1291769,2003-06-24,Female,Finance,Sophomore,2021-01-19,2.68,Inactive,Rawalpindi,No
+STU0944,Ravi,Mirza,ravi.mirza944@university.edu,+92-331-8593642,2006-09-11,Female,Electrical Engineering,Junior,2020-03-23,2.26,Inactive,Quetta,No
+STU0945,Saad,Kumar,saad.kumar945@university.edu,+92-331-9687763,2003-02-23,Female,Computer Science,Freshman,2024-04-22,2.38,Active,Rawalpindi,Yes
+STU0946,Nadia,Joshi,nadia.joshi946@university.edu,+92-311-5099811,2000-06-21,Female,Mechanical Engineering,Junior,2020-06-17,2.39,Active,Lahore,No
+STU0947,Mason,Gupta,mason.gupta947@university.edu,+92-344-8537488,2005-03-01,Male,Electrical Engineering,Junior,2021-03-14,3.69,Graduated,Faisalabad,No
+STU0948,Sadia,Wilson,sadia.wilson948@university.edu,+92-347-9725456,2002-09-06,Female,Chemistry,Freshman,2021-05-26,1.98,Active,Hyderabad,No
+STU0949,Faisal,Akhtar,faisal.akhtar949@university.edu,+92-319-9777607,1998-02-04,Female,Psychology,Sophomore,2023-07-05,1.87,Active,Hyderabad,No
+STU0950,Usman,Sarwar,usman.sarwar950@university.edu,+92-347-3070908,1998-03-05,Male,Psychology,Senior,2019-11-23,2.04,Active,Karachi,No
+STU0951,Asim,Khan,asim.khan951@university.edu,+92-328-9422048,1998-07-24,Male,Chemistry,Freshman,2020-06-09,2.38,Graduated,Quetta,No
+STU0952,Rohan,Raza,rohan.raza952@university.edu,+92-312-8938605,2002-11-05,Female,Civil Engineering,Sophomore,2020-02-13,2.23,Graduated,Multan,No
+STU0953,Sadia,Sheikh,sadia.sheikh953@university.edu,+92-321-8311783,2000-12-06,Female,Management,Sophomore,2021-05-11,2.99,Graduated,Peshawar,No
+STU0954,Bilal,Joshi,bilal.joshi954@university.edu,+92-329-8736886,2004-03-20,Male,Physics,Senior,2021-05-09,2.26,Active,Lahore,No
+STU0955,Rukhsana,Agarwal,rukhsana.agarwal955@university.edu,+92-332-8858093,2005-10-14,Female,Business Administration,Senior,2022-06-28,3.84,Active,Multan,No
+STU0956,Madiha,Ahmed,madiha.ahmed956@university.edu,+92-318-6073262,2004-04-08,Male,Computer Science,Junior,2023-12-19,2.55,Active,Sialkot,No
+STU0957,Fatima,Mehta,fatima.mehta957@university.edu,+92-343-8721222,1999-05-31,Male,Economics,Freshman,2023-06-04,1.51,Active,Quetta,Yes
+STU0958,Noor,Moore,noor.moore958@university.edu,+92-331-2021141,1999-02-03,Male,Finance,Freshman,2021-04-18,2.91,Graduated,Peshawar,No
+STU0959,Iqra,Johnson,iqra.johnson959@university.edu,+92-319-6048133,1999-07-13,Female,Physics,Freshman,2023-06-15,3.1,Active,Sialkot,No
+STU0960,Sana,Malik,sana.malik960@university.edu,+92-343-2625102,1998-01-01,Male,Mathematics,Sophomore,2023-01-19,3.7,Active,Hyderabad,Yes
+STU0961,Olivia,Brown,olivia.brown961@university.edu,+92-329-7787345,2002-12-23,Female,Economics,Sophomore,2019-12-23,3.82,Active,Rawalpindi,No
+STU0962,Liam,Taylor,liam.taylor962@university.edu,+92-317-8253691,2005-08-22,Male,Psychology,Freshman,2024-06-25,3.15,Active,Islamabad,No
+STU0963,Tariq,Brown,tariq.brown963@university.edu,+92-340-5865999,2006-04-26,Female,Information Technology,Freshman,2022-09-24,2,Inactive,Hyderabad,No
+STU0964,Arjun,Hussain,arjun.hussain964@university.edu,+92-339-7994362,2002-05-22,Female,Economics,Sophomore,2023-07-30,3.5,Active,Quetta,No
+STU0965,Sana,Davis,sana.davis965@university.edu,+92-349-8457126,2002-05-15,Male,Computer Science,Junior,2022-12-02,2.26,Active,Hyderabad,No
+STU0966,Maria,Khan,maria.khan966@university.edu,+92-342-4536303,1999-10-11,Female,Business Administration,Senior,2022-06-22,3.64,Inactive,Lahore,No
+STU0967,Priya,Mirza,priya.mirza967@university.edu,+92-339-3349469,2001-12-12,Female,Mechanical Engineering,Junior,2023-09-12,2.91,Active,Lahore,No
+STU0968,Rizwan,Smith,rizwan.smith968@university.edu,+92-342-9815318,2004-10-17,Female,Mechanical Engineering,Sophomore,2020-09-04,2.94,Graduated,Faisalabad,No
+STU0969,Aroha,Taylor,aroha.taylor969@university.edu,+92-320-4887353,2002-07-12,Male,Electrical Engineering,Freshman,2019-12-02,1.57,Active,Hyderabad,No
+STU0970,Ravi,Baig,ravi.baig970@university.edu,+92-316-3919201,2006-08-28,Female,Statistics,Senior,2023-10-10,3.49,Active,Karachi,No
+STU0971,Sana,Ali,sana.ali971@university.edu,+92-348-1494247,2006-05-30,Male,Electrical Engineering,Junior,2022-02-21,3.41,Active,Hyderabad,No
+STU0972,Bilal,Davis,bilal.davis972@university.edu,+92-338-5799782,2004-03-29,Male,Physics,Sophomore,2020-10-05,2.13,Graduated,Islamabad,No
+STU0973,Liam,Williams,liam.williams973@university.edu,+92-316-4414828,2006-11-10,Male,Physics,Sophomore,2020-02-24,2.96,Active,Faisalabad,No
+STU0974,Jawad,Jones,jawad.jones974@university.edu,+92-343-9324443,1998-10-22,Male,Business Administration,Sophomore,2020-09-14,3.21,Inactive,Hyderabad,No
+STU0975,Asim,Taylor,asim.taylor975@university.edu,+92-338-8172456,2004-04-07,Female,Finance,Freshman,2020-06-09,3.5,Inactive,Lahore,No
+STU0976,James,Williams,james.williams976@university.edu,+92-313-6551912,2001-05-06,Male,Electrical Engineering,Sophomore,2020-04-29,2.75,Active,Quetta,No
+STU0977,Pooja,Singh,pooja.singh977@university.edu,+92-328-2254551,1998-10-06,Male,Finance,Junior,2024-07-20,1.89,Active,Sialkot,Yes
+STU0978,Naveed,Akhtar,naveed.akhtar978@university.edu,+92-312-6671458,2004-07-15,Female,Psychology,Junior,2021-02-20,3.13,Active,Faisalabad,Yes
+STU0979,Bilal,Ansari,bilal.ansari979@university.edu,+92-313-4953000,2004-02-19,Female,Finance,Freshman,2023-10-12,2.32,Inactive,Sialkot,Yes
+STU0980,Asim,Malik,asim.malik980@university.edu,+92-315-9032452,2002-09-01,Male,Civil Engineering,Junior,2023-10-24,3.03,Graduated,Karachi,Yes
+STU0981,Hassan,Johnson,hassan.johnson981@university.edu,+92-340-6090515,2003-09-11,Male,Physics,Freshman,2023-04-24,2.38,Active,Karachi,No
+STU0982,Naveed,Moore,naveed.moore982@university.edu,+92-345-9089526,2002-04-03,Male,Mechanical Engineering,Senior,2023-07-02,3.34,Active,Islamabad,No
+STU0983,Vikram,Verma,vikram.verma983@university.edu,+92-349-7169127,2004-02-29,Female,Mathematics,Sophomore,2020-04-24,2.59,Active,Multan,Yes
+STU0984,Amna,Baig,amna.baig984@university.edu,+92-344-1768056,1999-01-12,Male,Civil Engineering,Sophomore,2019-09-21,2.07,Active,Lahore,Yes
+STU0985,Bilal,Agarwal,bilal.agarwal985@university.edu,+92-348-5097740,2000-01-10,Female,Chemistry,Sophomore,2019-11-29,2.29,Inactive,Multan,No
+STU0986,Arjun,Akhtar,arjun.akhtar986@university.edu,+92-344-4453773,2005-05-13,Female,Electrical Engineering,Junior,2020-02-04,2.13,Active,Hyderabad,No
+STU0987,Bushra,Miller,bushra.miller987@university.edu,+92-327-6349565,2001-04-13,Male,Finance,Freshman,2023-05-01,2.11,Active,Multan,No
+STU0988,Maria,Qureshi,maria.qureshi988@university.edu,+92-343-4867751,2000-04-13,Female,Management,Sophomore,2020-06-07,3.6,Active,Faisalabad,No
+STU0989,Hassan,Javed,hassan.javed989@university.edu,+92-317-1357181,2005-10-31,Female,Psychology,Freshman,2023-04-24,3.41,Active,Quetta,No
+STU0990,Samina,Qureshi,samina.qureshi990@university.edu,+92-341-1316224,1998-09-02,Female,Chemistry,Senior,2024-06-16,3.02,Active,Karachi,No
+STU0991,Rabia,Gupta,rabia.gupta991@university.edu,+92-329-1525229,2000-01-26,Female,Mechanical Engineering,Freshman,2022-01-30,2.83,Inactive,Faisalabad,No
+STU0992,Emma,Wilson,emma.wilson992@university.edu,+92-349-8282586,2000-06-05,Female,Statistics,Freshman,2019-10-27,2.35,Active,Rawalpindi,No
+STU0993,Rohan,Sarwar,rohan.sarwar993@university.edu,+92-346-9705913,2003-12-31,Female,Psychology,Sophomore,2022-01-16,2.93,Active,Hyderabad,No
+STU0994,Bilal,Khan,bilal.khan994@university.edu,+92-315-5193173,2001-02-23,Female,Statistics,Junior,2023-06-29,3.88,Inactive,Multan,Yes
+STU0995,Tahira,Hussain,tahira.hussain995@university.edu,+92-348-1207016,2002-01-21,Male,Chemistry,Junior,2023-05-13,2.13,Inactive,Faisalabad,No
+STU0996,Noah,Butt,noah.butt996@university.edu,+92-339-1620820,2002-12-23,Female,Psychology,Senior,2019-10-06,2.6,Graduated,Rawalpindi,No
+STU0997,Junaid,Hassan,junaid.hassan997@university.edu,+92-345-6268490,2004-07-01,Male,Electrical Engineering,Senior,2021-03-20,3.74,Active,Quetta,No
+STU0998,Saad,Johnson,saad.johnson998@university.edu,+92-349-1831808,1999-06-06,Male,Physics,Freshman,2023-03-14,1.94,Graduated,Karachi,No
+STU0999,Sneha,Brown,sneha.brown999@university.edu,+92-324-2020270,2002-12-09,Female,Civil Engineering,Junior,2021-06-11,1.6,Active,Faisalabad,Yes
+STU1000,Zubair,Javed,zubair.javed1000@university.edu,+92-317-9573753,2001-12-03,Male,Electrical Engineering,Sophomore,2020-02-06,2.77,Active,Faisalabad,No
